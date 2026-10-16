@@ -86,5 +86,6 @@
 </script>
 <script type="module" src="{{ asset('js/site.js') }}?v={{ filemtime(public_path('js/site.js')) }}"></script>
 <script type="module" src="{{ asset('js/extras.js') }}?v={{ filemtime(public_path('js/extras.js')) }}"></script>
+<script src="{{ asset('js/track.js') }}?v={{ filemtime(public_path('js/track.js')) }}" defer></script>
 </body>
 </html>

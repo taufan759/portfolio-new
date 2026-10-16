@@ -31,6 +31,8 @@ Route::get('llms-full.txt', [SeoController::class, 'llmsFull']);
 Route::get('ai.txt', [SeoController::class, 'aiTxt']);
 Route::get('.well-known/ai.txt', [SeoController::class, 'aiTxt']);
 
+Route::post('/track/alive', [\App\Http\Controllers\TrackController::class, 'alive'])->middleware('throttle:30,1')->name('track.alive');
+Route::post('/track/click', [\App\Http\Controllers\TrackController::class, 'click'])->middleware('throttle:60,1')->name('track.click');
 Route::post('/contact', [ContactController::class, 'store'])->middleware('throttle:5,1')->name('contact.store');
 
 Route::prefix('{locale}')->where(['locale' => 'id|en'])->middleware([SetLocale::class, \App\Http\Middleware\TrackVisit::class])->group(function () {
