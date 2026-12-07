@@ -24,3 +24,6 @@ Homestead.yaml
 Thumbs.db
 /docs/image/
 /public/images/uploads/
+
+/.omc/
+/storage/framework/lsp-*.php
