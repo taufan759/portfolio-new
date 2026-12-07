@@ -14,6 +14,11 @@ return [
     |
     */
 
+    // Shared key the n8n article workflow sends as X-API-KEY to POST /api/posts.
+    'post_api' => [
+        'key' => env('POST_API_KEY'),
+    ],
+
     'postmark' => [
         'key' => env('POSTMARK_API_KEY'),
     ],
