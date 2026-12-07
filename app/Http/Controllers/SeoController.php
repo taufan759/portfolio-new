@@ -12,6 +12,7 @@ use App\Models\Post;
 use App\Models\Profile;
 use App\Models\Project;
 use App\Support\Seo;
+use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\Cache;
 
 /**
@@ -89,8 +90,9 @@ class SeoController extends Controller
     {
         $entries = [];
 
+        $pagesLastmod = Carbon::parse(config('seo.pages_lastmod'));
         foreach (self::PAGES as $name) {
-            $entries[] = ['name' => $name, 'params' => [], 'locales' => SetLocale::LOCALES, 'lastmod' => null];
+            $entries[] = ['name' => $name, 'params' => [], 'locales' => SetLocale::LOCALES, 'lastmod' => $pagesLastmod];
         }
 
         foreach (Project::where('is_published', true)->get() as $project) {
@@ -144,7 +146,7 @@ class SeoController extends Controller
 
             $out[] = "# {$site['name']}";
             $out[] = '';
-            $out[] = "> Portfolio of {$site['name']}, a software engineer and AI enthusiast based in {$site['city']}, {$site['region']}, Indonesia, working at {$site['employer']}. Software across web and apps with Laravel and React; AI products such as a social-listening platform, an adaptive AI wellness analyzer, a product concept simulator and chatbots; n8n automation and sitemap content pipelines; Midtrans payments; and technical SEO / LLM discoverability. The site is available in Indonesian (/id) and English (/en).";
+            $out[] = "> Portfolio of {$site['name']}, a software engineer, AI enthusiast and content creator based in {$site['city']}, {$site['region']}, Indonesia, working at {$site['employer']}. Software across web and apps with Laravel and React; AI products such as a social-listening platform, an adaptive AI wellness analyzer, a product concept simulator and chatbots; n8n automation and sitemap content pipelines; Midtrans payments; and technical SEO / LLM discoverability. He also runs two Indonesian short-video channels on history and science, and writes personal essays. The site is available in Indonesian (/id) and English (/en).";
             $out[] = '';
 
             $out[] = '## Key facts';
@@ -172,6 +174,12 @@ class SeoController extends Controller
             $out[] = '## Projects';
             foreach (Project::listed()->get() as $p) {
                 $out[] = '- ['.$p->title.']('.$this->link('projects.show', ['slug' => $p->slug], 'en').'): '.$p->description;
+            }
+
+            $out[] = '';
+            $out[] = '## Content channels';
+            foreach (config('site.channels') as $i => $channel) {
+                $out[] = '- '.$channel['name'].': '.trans('site.home.channels', [], 'en')[$i].' '.implode(', ', array_map(fn ($p, $u) => "{$p} {$u}", array_keys($channel['links']), $channel['links']));
             }
 
             $posts = Post::where('is_published', true)->latest('published_at')->limit(30)->get();
@@ -342,6 +350,11 @@ class SeoController extends Controller
             foreach ($site['social'] as $name => $url) {
                 $out[] = "- {$name}: {$url}";
             }
+            foreach ($site['channels'] as $channel) {
+                foreach ($channel['links'] as $platform => $url) {
+                    $out[] = "- {$channel['name']} ({$platform}): {$url}";
+                }
+            }
 
             return implode("\n", $out)."\n";
         });
@@ -379,6 +392,50 @@ class SeoController extends Controller
             "#   {$origin}/sitemap.xml",
             '',
         ]), 3600);
+    }
+
+    /** RSS feed of the writing, for feed readers and AI crawlers. Each post links to the language it exists in (English first). */
+    public function feed()
+    {
+        $xml = Cache::remember('feed.xml:'.Seo::origin(), 600, function () {
+            $origin = Seo::origin();
+            $name = e(config('site.name'));
+            $items = '';
+
+            foreach (Post::where('is_published', true)->where('published_at', '<=', now())->latest('published_at')->limit(50)->get() as $post) {
+                $locale = $post->isTranslated('en') ? 'en' : 'id';
+                $sfx = $locale === 'id' ? '_id' : '';
+                $url = e($this->link('blog.show', ['slug' => $post->slug], $locale));
+
+                $items .= '<item><title>'.e($post->{'title'.$sfx}).'</title><link>'.$url.'</link><guid isPermaLink="true">'.$url.'</guid>'
+                    .'<description>'.e((string) $post->{'excerpt'.$sfx}).'</description>'
+                    .'<pubDate>'.$post->published_at->toRfc2822String().'</pubDate><dc:creator>'.$name.'</dc:creator>';
+
+                // length and type from the real file, or Search Console reports "Missing XML attribute" (Lunaray lesson).
+                $path = $post->cover ? public_path($post->cover) : null;
+                if ($path && is_file($path)) {
+                    $items .= '<enclosure url="'.e($origin.'/'.ltrim($post->cover, '/')).'" length="'.filesize($path).'" type="'.(mime_content_type($path) ?: 'image/webp').'"/>';
+                }
+                $items .= "</item>\n";
+            }
+
+            return '<?xml version="1.0" encoding="UTF-8"?>'."\n"
+                .'<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>'
+                ."<title>{$name}</title><link>{$origin}</link><description>".e(trans('site.home.writing_p', [], 'en')).'</description>'
+                .'<atom:link href="'.$origin.'/feed.xml" rel="self" type="application/rss+xml"/>'."\n"
+                .$items.'</channel></rss>';
+        });
+
+        return response($xml, 200, ['Content-Type' => 'application/rss+xml; charset=UTF-8', 'Cache-Control' => 'public, max-age=600']);
+    }
+
+    /** IndexNow key file: search engines fetch it to confirm the pings come from this site. */
+    public function indexNowKey()
+    {
+        $key = config('seo.indexnow_key');
+        abort_unless($key, 404);
+
+        return $this->text($key, 86400);
     }
 
     /** Languages a content record is really available in. */

@@ -30,6 +30,9 @@ Route::get('llms.txt', [SeoController::class, 'llms']);
 Route::get('llms-full.txt', [SeoController::class, 'llmsFull']);
 Route::get('ai.txt', [SeoController::class, 'aiTxt']);
 Route::get('.well-known/ai.txt', [SeoController::class, 'aiTxt']);
+Route::get('feed.xml', [SeoController::class, 'feed'])->name('feed');
+Route::get('feed', [SeoController::class, 'feed']);
+Route::get('indexnow.txt', [SeoController::class, 'indexNowKey']);
 
 Route::post('/track/alive', [\App\Http\Controllers\TrackController::class, 'alive'])->middleware('throttle:30,1')->name('track.alive');
 Route::post('/track/click', [\App\Http\Controllers\TrackController::class, 'click'])->middleware('throttle:60,1')->name('track.click');

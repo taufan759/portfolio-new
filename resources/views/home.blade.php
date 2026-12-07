@@ -128,25 +128,28 @@
   </div>
 </section>
 
-
-
-<!-- ================= CURRENTLY READING ================= -->
-<section class="home-sec" id="reading">
+<!-- ================= CONTENT ================= -->
+<section class="home-sec" id="content">
   <div class="shell home-inner">
     <div class="home-head">
-      <h2 class="home-h2">{{ __('site.books.reading') }}</h2>
-      <a href="{{ route('books.index') }}" class="home-all">{{ __('site.home.reading_all') }}</a>
+      <div>
+        <h2 class="home-h2">{{ __('site.home.content_h') }}</h2>
+        <p class="home-p">{{ __('site.home.content_p') }}</p>
+      </div>
     </div>
-    <div class="book-list">
-      @forelse ($books as $book)
-        <div class="book-row has-cover">
-          @if ($book->cover)<img class="book-cover" src="{{ asset($book->cover) }}" alt="{{ $book->title }}" width="56" height="84" loading="lazy" decoding="async">@endif
-          <div class="book-info"><strong>{{ $book->title }}</strong><small>{{ $book->author }}</small></div>
-        </div>
-      @empty
-        <p class="journal-empty">{{ __('site.home.reading_empty') }}</p>
-      @endforelse
-    </div>
+    <ul class="focus-grid">
+      @foreach (config('site.channels') as $i => $channel)
+        <li class="focus-card">
+          <h3>{{ $channel['name'] }}</h3>
+          <p>{{ __('site.home.channels')[$i] ?? '' }}</p>
+          <ul class="chip-list channel-links">
+            @foreach ($channel['links'] as $platform => $url)
+              <li><a href="{{ $url }}" target="_blank" rel="noopener" aria-label="{{ $channel['name'] }}: {{ $platform }}">{{ $platform }}</a></li>
+            @endforeach
+          </ul>
+        </li>
+      @endforeach
+    </ul>
   </div>
 </section>
 
@@ -177,8 +180,28 @@
   </div>
 </section>
 
+<!-- ================= CURRENTLY READING ================= -->
+<section class="home-sec" id="reading">
+  <div class="shell home-inner">
+    <div class="home-head">
+      <h2 class="home-h2">{{ __('site.books.reading') }}</h2>
+      <a href="{{ route('books.index') }}" class="home-all">{{ __('site.home.reading_all') }}</a>
+    </div>
+    <div class="book-list">
+      @forelse ($books as $book)
+        <div class="book-row has-cover">
+          @if ($book->cover)<img class="book-cover" src="{{ asset($book->cover) }}" alt="{{ $book->title }}" width="56" height="84" loading="lazy" decoding="async">@endif
+          <div class="book-info"><strong>{{ $book->title }}</strong><small>{{ $book->author }}</small></div>
+        </div>
+      @empty
+        <p class="journal-empty">{{ __('site.home.reading_empty') }}</p>
+      @endforelse
+    </div>
+  </div>
+</section>
+
 <!-- ================= NEWS PREVIEW ================= -->
-<section class="home-sec" id="news">
+<section class="home-sec alt" id="news">
   <div class="shell home-inner">
     <div class="home-head">
       <h2 class="home-h2">{{ __('site.home.news_h') }}</h2>

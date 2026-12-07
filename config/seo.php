@@ -14,6 +14,12 @@ return [
     'primary_host' => $primary,
     'indexable_hosts' => $primary ? array_values(array_unique([$primary, 'www.'.$primary])) : [],
 
+    // IndexNow key (8-128 letters, digits or dashes); empty disables pinging Bing and the other IndexNow engines.
+    'indexnow_key' => env('INDEXNOW_KEY'),
+
+    // Last real copy change on the static pages (home, about, ...), used as their <lastmod>. Raise it when that copy changes.
+    'pages_lastmod' => '2026-12-07',
+
     // Crawlers that are explicitly welcome (search, AI search and answer engines). Listed in robots.txt and ai.txt.
     'ai_crawlers' => [
         'GPTBot', 'ChatGPT-User', 'OAI-SearchBot', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'anthropic-ai',

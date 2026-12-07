@@ -77,6 +77,7 @@ class Seo
             'worksFor' => [
                 '@type' => 'Organization',
                 'name' => $site['employer'],
+                'url' => 'https://lunaray.id/',
                 'address' => ['@type' => 'PostalAddress', 'addressLocality' => $site['city'], 'addressRegion' => $site['region'], 'addressCountry' => $site['country']],
             ],
             'alumniOf' => ['@type' => 'CollegeOrUniversity', 'name' => $site['university']],

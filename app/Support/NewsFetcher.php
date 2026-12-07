@@ -66,6 +66,8 @@ class NewsFetcher
         NewsItem::where('created_at', '<', now()->subDays(config('news.keep_days')))->delete();
         // Drop items from sources that are no longer configured.
         NewsItem::whereNotIn('source', array_keys(config('news.sources')))->delete();
+        // The table only holds keep_days of headlines (a few dozen rows), so checking each title is cheap.
+        NewsItem::get(['id', 'title'])->filter(fn ($n) => self::isGadget($n->title))->each->delete();
 
         Cache::put('news.last_fetch', now()->timestamp);
 
@@ -99,6 +101,14 @@ class NewsFetcher
         return (bool) preg_match('/\b('.implode('|', $words).')\b/iu', $text);
     }
 
+    /** Device and shopping headlines (phones, laptops, prices, specs) are skipped on every source, filtered or not. */
+    public static function isGadget(string $title): bool
+    {
+        $words = array_map(fn ($w) => preg_quote($w, '/'), config('news.exclude'));
+
+        return (bool) preg_match('/\b('.implode('|', $words).')\b/iu', $title);
+    }
+
     private function store(string $source, string $xmlBody, bool $filter, string $lang, int $max): int
     {
         $previous = libxml_use_internal_errors(true);
@@ -129,7 +139,7 @@ class NewsFetcher
             $summary = (string) ($item->description ?? $item->summary ?? $item->content ?? '');
             $summary = Str::limit(trim(preg_replace('/\s+/', ' ', strip_tags(html_entity_decode($summary)))), 280);
 
-            if ($filter && ! $this->isRelevant($title.' '.$summary, $lang)) {
+            if (($filter && ! $this->isRelevant($title.' '.$summary, $lang)) || self::isGadget($title)) {
                 continue;
             }
 

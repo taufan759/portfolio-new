@@ -11,7 +11,6 @@ return [
         'Liputan6 Tekno' => ['url' => 'https://feed.liputan6.com/rss/tekno', 'filter' => true, 'lang' => 'id'],
         'CNN Indonesia Teknologi' => ['url' => 'https://www.cnnindonesia.com/teknologi/rss', 'filter' => true, 'lang' => 'id'],
         'Antara Tekno' => ['url' => 'https://www.antaranews.com/rss/tekno.xml', 'filter' => true, 'lang' => 'id'],
-        'JagatReview' => ['url' => 'https://www.jagatreview.com/feed/', 'filter' => true, 'lang' => 'id'],
 
         // International media (English pages)
         'Laravel News' => ['url' => 'https://feed.laravel-news.com/', 'filter' => false, 'lang' => 'en'],
@@ -38,6 +37,15 @@ return [
         'developer', 'developers', 'programming', 'software', 'open source', 'github', 'laravel', 'php', 'javascript',
         'python', 'react', 'api', 'web', 'framework', 'database', 'cloud', 'server', 'hosting', 'startup', 'ux', 'ui',
         'design', 'security', 'seo', 'search', 'automation', 'data',
+    ],
+
+    // Headlines about devices and shopping are dropped on every source (title only, whole words, case-insensitive).
+    'exclude' => [
+        'hp', 'ponsel', 'smartphone', 'handphone', 'iphone', 'ipad', 'android', 'samsung', 'galaxy', 'xiaomi', 'redmi',
+        'poco', 'oppo', 'vivo', 'realme', 'infinix', 'tecno', 'huawei', 'honor', 'pixel', 'laptop', 'notebook', 'tablet',
+        'smartwatch', 'jam pintar', 'earbuds', 'tws', 'headphone', 'headphones', 'kamera', 'camera', 'gadget', 'gawai',
+        'harga', 'spesifikasi', 'spek', 'unboxing', 'review', 'promo', 'diskon', 'deal', 'deals', 'sale', 'gaming',
+        'console', 'konsol', 'playstation', 'nintendo', 'xbox', 'tv', 'phone', 'phones', 'watch', 'airpods', 'macbook',
     ],
 
     // Max items read per source per fetch, and how long old items are retained.

@@ -23,6 +23,150 @@ class PostSeeder extends Seeder
     {
         return [
             [
+                'slug' => 'video-dari-kode-pelajaran-dari-dua-channel-video-pendek',
+                'title' => 'Video From Code: What Two Short-Video Channels Taught Me',
+                'title_id' => 'Video dari Kode: Pelajaran dari Dua Channel Video Pendek',
+                'excerpt' => 'I run two short-video channels on history and science, and every frame is built in React with Remotion. Notes on the pipeline, the parts that broke, and why a video is easier to fix when it is code.',
+                'excerpt_id' => 'Saya mengelola dua channel video pendek tentang sejarah dan sains, dan setiap framenya dibangun di React dengan Remotion. Catatan soal alurnya, bagian yang pernah rusak, dan kenapa video lebih gampang diperbaiki kalau bentuknya kode.',
+                'published_at' => Carbon::parse('2026-12-07 08:00:00'),
+                'body' => <<<'MD'
+Since late 2026 I have been running two Indonesian short-video channels. Sebab Sejarah explains the history and science behind news people are talking about. Receh Tapi Ilmiah takes small everyday things, like why a cold drink "sweats", and explains them with science. Both publish one video a day on YouTube, TikTok and Instagram.
+
+I do not use a video editor for either of them. Every video is a React project rendered with Remotion, a library that turns components into frames. That choice came from habit more than strategy: I already write software all day, and I wanted the videos to behave like software too.
+
+#### What "video as code" means in practice
+
+A video starts as a script split into beats, one short sentence each. The beats live in a JSON file together with what should be on screen for each one: a caption, an image, an animated diagram, a sound effect. A React composition reads that file and draws every frame.
+
+The result is that a change is an edit, not a re-cut. When a fact needs correcting or a caption is too long, I change one line and render again. When a channel changes its style, the change goes into a shared component and every future video picks it up.
+
+#### Subtitles that follow the voice
+
+Word-by-word subtitles are expected on short video, and timing them by hand is slow. I run the narration through Whisper, which returns the time each word is spoken, then map those times onto the beats. The subtitle highlights each word as it is said. Before that step, captions drifted half a second off the voice by the end of a minute, which is enough to look broken.
+
+#### The boring parts that decide everything
+
+- **Facts first.** Every topic gets a short brief with at least two sources before a script is written. Disputed numbers are written as a range. A channel about history loses trust fast if it gets one date wrong.
+- **The first three seconds.** The opening frame states a claim in a few words and something on screen is already moving. Most viewers decide within that window.
+- **Under a minute.** Scripts stay around 120 to 130 words. Topics that need more time are saved for a longer format.
+- **Publishing through the API.** Uploads go through the YouTube Data API: private, with a scheduled publish time and a custom thumbnail, then a status check to confirm it worked. The daily quota is shared by both channels, which is roughly six uploads a day, so a missed day cannot be fixed by uploading everything at once.
+
+#### Things that broke
+
+Rendering on Windows quietly filled my C: drive. Each render left more than a gigabyte of temporary files behind, and after a week the disk was full. A small scheduled task that clears the render temp folder every hour fixed it.
+
+3D scenes were the other lesson. I tried a Blender pipeline for a while. It looked worse than what I could do with simple shapes in the browser and took far longer, so I went back to code.
+
+#### Why I keep doing it this way
+
+A video built from data can be checked like code. I can search every script for a word the voice mispronounces, rebuild a dashboard of what was published, and re-render a whole series with one fixed component. For someone who builds software for a living, that makes making videos feel familiar.
+MD,
+                'body_id' => <<<'MD'
+Sejak akhir 2026 saya mengelola dua channel video pendek berbahasa Indonesia. Sebab Sejarah menjelaskan sejarah dan sains di balik berita yang sedang ramai. Receh Tapi Ilmiah mengambil hal kecil sehari-hari, misalnya kenapa gelas es "berkeringat", lalu menjelaskannya dengan sains. Keduanya tayang satu video per hari di YouTube, TikTok, dan Instagram.
+
+Saya tidak memakai aplikasi edit video untuk keduanya. Setiap video adalah proyek React yang dirender dengan Remotion, library yang mengubah komponen menjadi frame. Pilihan ini lebih karena kebiasaan daripada strategi: sehari-hari saya menulis perangkat lunak, dan saya ingin videonya juga bisa diperlakukan seperti perangkat lunak.
+
+#### Seperti apa "video sebagai kode"
+
+Sebuah video dimulai dari naskah yang dipecah menjadi beat, masing-masing satu kalimat pendek. Beat-beat itu disimpan di file JSON bersama apa yang tampil di layar untuk setiap beat: teks, gambar, diagram bergerak, efek suara. Komposisi React membaca file itu lalu menggambar setiap frame.
+
+Hasilnya, perubahan cukup berupa edit, bukan potong ulang. Kalau ada fakta yang perlu dibetulkan atau teks yang terlalu panjang, saya ubah satu baris lalu render lagi. Kalau gaya channel berubah, perubahannya masuk ke komponen bersama dan semua video berikutnya ikut memakainya.
+
+#### Subtitle yang mengikuti suara
+
+Subtitle per kata sudah jadi standar di video pendek, dan mengatur waktunya manual itu lama. Narasi saya jalankan lewat Whisper, yang mengembalikan waktu setiap kata diucapkan, lalu waktu itu dipasangkan ke beat. Subtitle menyorot setiap kata tepat saat diucapkan. Sebelum langkah ini ada, subtitle meleset setengah detik dari suara di akhir video satu menit, dan itu sudah cukup untuk terlihat rusak.
+
+#### Bagian membosankan yang menentukan semuanya
+
+- **Fakta dulu.** Setiap topik punya brief singkat dengan minimal dua sumber sebelum naskah ditulis. Angka yang masih diperdebatkan ditulis sebagai rentang. Channel sejarah cepat kehilangan kepercayaan kalau salah satu tanggal saja.
+- **Tiga detik pertama.** Frame pembuka menyatakan klaim dalam beberapa kata, dan sudah ada yang bergerak di layar. Kebanyakan penonton memutuskan lanjut atau tidak di rentang itu.
+- **Di bawah satu menit.** Naskah dijaga sekitar 120 sampai 130 kata. Topik yang butuh waktu lebih lama disimpan untuk format yang lebih panjang.
+- **Tayang lewat API.** Unggahan lewat YouTube Data API: private, dengan jadwal tayang dan thumbnail sendiri, lalu statusnya dicek ulang untuk memastikan berhasil. Kuota hariannya dipakai bersama kedua channel, kira-kira enam unggahan per hari, jadi hari yang terlewat tidak bisa ditebus dengan mengunggah semuanya sekaligus.
+
+#### Yang pernah rusak
+
+Render di Windows diam-diam memenuhi drive C. Setiap render meninggalkan lebih dari satu gigabyte file sementara, dan setelah seminggu disknya penuh. Tugas terjadwal kecil yang membersihkan folder sementara render setiap jam menyelesaikannya.
+
+Pelajaran lainnya soal adegan 3D. Saya sempat mencoba alur Blender. Hasilnya lebih jelek daripada bentuk sederhana yang bisa saya buat di browser dan jauh lebih lama, jadi saya kembali ke kode.
+
+#### Kenapa saya tetap memakai cara ini
+
+Video yang dibangun dari data bisa diperiksa seperti kode. Saya bisa mencari di semua naskah kata yang salah dilafalkan, membangun ulang dashboard berisi apa saja yang sudah tayang, dan merender ulang satu seri penuh cukup dengan memperbaiki satu komponen. Buat orang yang sehari-hari membangun perangkat lunak, membuat video jadi terasa akrab.
+MD,
+            ],
+            [
+                'slug' => 'bekerja-dengan-ai-coding-agent-yang-saya-serahkan-dan-yang-saya-pegang',
+                'title' => 'Working With an AI Coding Agent: What I Hand Over and What I Keep',
+                'title_id' => 'Bekerja dengan AI Coding Agent: Yang Saya Serahkan dan Yang Tetap Saya Pegang',
+                'excerpt' => 'An AI agent now reads my repositories, writes changes and runs the tests. After months of daily use, this is where it saves real time, where it needs a short leash, and which decisions I never hand over.',
+                'excerpt_id' => 'AI agent sekarang membaca repositori saya, menulis perubahan, dan menjalankan tes. Setelah berbulan-bulan dipakai setiap hari, ini bagian yang benar-benar menghemat waktu, bagian yang perlu diawasi ketat, dan keputusan yang tidak pernah saya serahkan.',
+                'published_at' => Carbon::parse('2026-12-06 08:00:00'),
+                'body' => <<<'MD'
+For most of 2026 an AI coding agent has been part of my daily work. It is not an autocomplete in the editor. It reads the repository, plans a change, edits several files, runs the tests and reports back. I use it on Laravel sites at work, on this portfolio, and on the tools behind my video channels.
+
+It changed how I spend my time more than how much code gets written. Here is the split that has settled after a few months.
+
+#### What I hand over
+
+- **Reading before changing.** "Find every place that builds this URL" or "how does this page get its data" used to cost me twenty minutes of searching. The agent answers with file paths and line numbers, and I can check them.
+- **Changes with a clear shape.** Adding a field to a form, a route and its test, a feed, a new config option. When I can describe what done looks like, the agent usually gets there in one pass.
+- **The first version of tests.** I ask for a small test with every non-trivial change. Even when I rewrite it, it shows me what the agent thinks the code should do, which is a quick way to spot a misunderstanding.
+- **Chores around the code.** Running migrations locally, reading a stack trace, checking an endpoint returns the right status, comparing how two projects solved the same thing.
+
+#### What I keep
+
+- **Anything that touches money, identity or deletion.** Payment flows, authentication and anything that removes data get my full review, line by line, and I run the risky step myself.
+- **Deploys and production servers.** The agent can prepare the commands. I decide when they run and I watch the result.
+- **What the product should be.** Which feature to build, what to cut, how a page should feel. The agent is good at options and bad at taste it has never seen.
+- **Final judgement on media.** It cannot hear audio or watch motion, and it says so. For my videos it writes scripts and checks timings in data, and I am the one who watches the render.
+
+#### Habits that made it work
+
+1. **A rules file in every repository.** A short document with the stack, the conventions, how to run tests and what not to touch. The agent reads it at the start of each session, so I stop repeating myself.
+2. **Small diffs.** One concern per change. A diff I can read in two minutes gets reviewed properly. A diff across thirty files does not.
+3. **Ask for verification, not confidence.** "Run it and show me the output" beats "are you sure". Last week, a check like this found a JavaScript file that had been deleted by accident and was freezing the page loader.
+4. **Correct it once, write it down.** When the agent repeats a mistake, the fix goes into the rules file, not into a longer prompt.
+
+#### Where it still goes wrong
+
+It can be confidently wrong about a library it remembers from an older version, so I point it at current documentation. It tends to add more than asked, an extra option or a wrapper nobody needs, and I trim that in review. And it will happily follow instructions it finds inside a web page or a document unless the tool around it is careful, which is one more reason the risky steps stay with me.
+
+The short version: I treat the agent like a fast, tireless colleague who has read every file but has never met the users. It does the reading and the typing. I keep the decisions.
+MD,
+                'body_id' => <<<'MD'
+Hampir sepanjang 2026, sebuah AI coding agent jadi bagian dari pekerjaan saya sehari-hari. Bentuknya bukan autocomplete di editor. Agent ini membaca repositori, merencanakan perubahan, mengedit beberapa file, menjalankan tes, lalu melapor balik. Saya memakainya di situs-situs Laravel di kantor, di portofolio ini, dan di alat-alat di balik channel video saya.
+
+Yang berubah lebih ke cara saya membagi waktu daripada seberapa banyak kode yang tertulis. Berikut pembagian yang akhirnya menetap setelah beberapa bulan.
+
+#### Yang saya serahkan
+
+- **Membaca sebelum mengubah.** "Cari semua tempat yang membangun URL ini" atau "halaman ini datanya dari mana" dulu bisa makan dua puluh menit mencari. Agent menjawab dengan path file dan nomor baris, dan saya bisa mengeceknya.
+- **Perubahan yang bentuknya jelas.** Menambah field di form, route beserta tesnya, feed, opsi config baru. Kalau saya bisa menjelaskan seperti apa hasil jadinya, agent biasanya sampai di sana dalam sekali jalan.
+- **Versi pertama tes.** Setiap perubahan yang tidak sepele saya minta disertai tes kecil. Walaupun nanti saya tulis ulang, tes itu menunjukkan apa yang menurut agent harus dilakukan kodenya, dan itu cara cepat menemukan salah paham.
+- **Pekerjaan kecil di sekitar kode.** Menjalankan migrasi di lokal, membaca stack trace, mengecek endpoint membalas status yang benar, membandingkan cara dua proyek menyelesaikan masalah yang sama.
+
+#### Yang tetap saya pegang
+
+- **Apa pun yang menyentuh uang, identitas, atau penghapusan.** Alur pembayaran, autentikasi, dan apa pun yang menghapus data saya tinjau penuh baris per baris, dan langkah yang berisiko saya jalankan sendiri.
+- **Deploy dan server produksi.** Agent boleh menyiapkan perintahnya. Saya yang memutuskan kapan dijalankan dan saya yang memantau hasilnya.
+- **Produk ini mau jadi apa.** Fitur mana yang dibangun, apa yang dipotong, halaman harus terasa seperti apa. Agent pandai memberi pilihan, tapi lemah soal selera yang belum pernah ia lihat.
+- **Penilaian akhir untuk media.** Agent tidak bisa mendengar audio atau menonton gerakan, dan ia mengakuinya. Untuk video saya, agent menulis naskah dan mengecek waktu di data, sedangkan yang menonton hasil render tetap saya.
+
+#### Kebiasaan yang membuatnya berhasil
+
+1. **File aturan di setiap repositori.** Dokumen pendek berisi stack, konvensi, cara menjalankan tes, dan apa yang tidak boleh disentuh. Agent membacanya setiap awal sesi, jadi saya tidak perlu mengulang-ulang.
+2. **Diff kecil.** Satu urusan per perubahan. Diff yang bisa dibaca dalam dua menit akan ditinjau dengan benar. Diff yang menyebar ke tiga puluh file tidak.
+3. **Minta bukti, bukan keyakinan.** "Jalankan dan tunjukkan hasilnya" lebih berguna daripada "kamu yakin?". Minggu lalu, pengecekan seperti ini menemukan file JavaScript yang tidak sengaja terhapus dan membuat loader halaman macet.
+4. **Koreksi sekali, lalu catat.** Kalau agent mengulang kesalahan yang sama, perbaikannya masuk ke file aturan, bukan ke prompt yang makin panjang.
+
+#### Di mana ia masih salah
+
+Agent bisa yakin tapi keliru soal library yang ia ingat dari versi lama, jadi saya arahkan ke dokumentasi terbaru. Ia cenderung menambah lebih dari yang diminta, seperti opsi tambahan atau pembungkus yang tidak dibutuhkan, dan itu saya pangkas saat review. Ia juga bisa saja mengikuti instruksi yang ia temukan di dalam halaman web atau dokumen kalau alat di sekitarnya tidak hati-hati, dan itu satu alasan lagi kenapa langkah berisiko tetap di tangan saya.
+
+Singkatnya, saya memperlakukan agent seperti rekan kerja yang cepat dan tidak kenal lelah, yang sudah membaca semua file tapi belum pernah bertemu penggunanya. Bagian membaca dan mengetik ia yang kerjakan. Keputusannya tetap saya yang pegang.
+MD,
+            ],
+            [
                 'slug' => 'seo-aeo-geo-membuat-situs-terbaca-mesin-pencari-dan-ai',
                 'title' => 'SEO, AEO and GEO: Making a Site Readable to Search Engines and AI Answer Engines',
                 'title_id' => 'SEO, AEO, dan GEO: Membuat Situs Terbaca oleh Mesin Pencari dan Mesin Jawaban AI',

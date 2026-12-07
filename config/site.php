@@ -3,7 +3,7 @@
 return [
     'name' => 'Muhammad Taufan Akbar',
     'short_name' => 'Taufan',
-    'name_variants' => ['Taufan Akbar', 'M. Taufan Akbar', 'Taufan', 'taufan759'],
+    'name_variants' => ['Taufan Akbar', 'M. Taufan Akbar', 'Taufan', 'taufan759', 'taufanakbr'],
     'email' => 'taufan759@gmail.com',
     'phone' => '+6289653600997',
     'phone_display' => '0896-5360-0997',
@@ -17,10 +17,23 @@ return [
         'LinkedIn' => 'https://www.linkedin.com/in/taufanhs/',
         'GitHub' => 'https://github.com/taufan759',
         'Medium' => 'https://medium.com/@taufan759',
-        'Instagram' => 'https://www.instagram.com/taufannhs_/',
+        'Instagram' => 'https://www.instagram.com/taufanakbr_/',
     ],
     'github' => 'taufan759',
-    'skills' => ['Laravel', 'PHP', 'MySQL', 'JavaScript', 'React.js', 'Node.js', 'Express.js', 'AI integration', 'Chatbots', 'n8n', 'Midtrans', 'Technical SEO', 'Machine learning', 'Tailwind CSS', 'Bootstrap', 'Firebase', 'Figma', 'Git & GitHub'],
+    // Short-video channels on the home page; descriptions live in lang site.home.channels (same order).
+    'channels' => [
+        ['name' => 'Sebab Sejarah', 'links' => [
+            'YouTube' => 'https://www.youtube.com/@SebabSejarah',
+            'TikTok' => 'https://www.tiktok.com/@sebabsejarah',
+            'Instagram' => 'https://www.instagram.com/sebabsejarah/',
+        ]],
+        ['name' => 'Receh Tapi Ilmiah', 'links' => [
+            'YouTube' => 'https://www.youtube.com/@RecehTapiIlmiah',
+            'TikTok' => 'https://www.tiktok.com/@recehtapiilmiah',
+            'Instagram' => 'https://www.instagram.com/recehtapiilmiah/',
+        ]],
+    ],
+    'skills' => ['Laravel', 'PHP', 'MySQL', 'JavaScript', 'React.js', 'Node.js', 'Express.js', 'AI integration', 'Chatbots', 'n8n', 'Midtrans', 'Technical SEO', 'Machine learning', 'Tailwind CSS', 'Bootstrap', 'Firebase', 'Figma', 'Git & GitHub', 'Remotion'],
     // Shown on the About page under "Organizations and programs".
     'orgs' => ['Universitas Bina Sarana Informatika', 'GreatEdu', 'DBS Foundation', 'Dicoding Indonesia', 'Kementerian Agama', 'Adaptable Consulting', 'PT Nibras Berkah Mulia'],
     'knows_about' => ['Software Engineering', 'Laravel', 'PHP', 'React', 'Node.js', 'MySQL', 'AI Integration', 'Chatbots', 'Social Listening', 'Workflow Automation', 'n8n', 'Midtrans Payment Gateway', 'Technical SEO', 'LLM Discoverability', 'Machine Learning', 'Web Scraping', 'Tailwind CSS', 'Figma', 'UI/UX Design'],

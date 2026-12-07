@@ -14,7 +14,7 @@ class ImportMedium extends Command
 {
     protected $signature = 'medium:import
         {handle=@taufan759 : Medium profile handle, e.g. @taufan759}
-        {--lang=id : Language the articles are written in (id or en)}
+        {--lang=auto : Language the articles are written in (auto, id or en)}
         {--dry-run : Show what would be imported without saving}';
 
     protected $description = 'Import articles from a Medium profile feed into the blog (skips articles already imported)';
@@ -22,8 +22,7 @@ class ImportMedium extends Command
     public function handle(): int
     {
         $handle = '@'.ltrim($this->argument('handle'), '@');
-        $lang = $this->option('lang') === 'en' ? 'en' : 'id';
-        $suffix = $lang === 'id' ? '_id' : '';
+        $forced = in_array($this->option('lang'), ['en', 'id'], true) ? $this->option('lang') : null;
 
         $response = Http::timeout(30)
             ->withUserAgent('TaufanPortfolioImport/1.0 (+https://github.com/taufan759/portfolio-new)')
@@ -56,9 +55,11 @@ class ImportMedium extends Command
 
             $html = (string) $item->children('content', true)->encoded;
             $date = Carbon::parse((string) $item->pubDate);
+            $lang = $forced ?? self::detectLang($html);
+            $suffix = $lang === 'id' ? '_id' : '';
 
             if ($this->option('dry-run')) {
-                $this->info("would import  {$title}  [{$date->toDateString()}]");
+                $this->info("would import  {$title}  [{$date->toDateString()}, {$lang}]");
 
                 continue;
             }
@@ -94,12 +95,22 @@ class ImportMedium extends Command
             ])->save();
 
             $imported++;
-            $this->info("import {$title}");
+            $this->info("import {$title} ({$lang})");
         }
 
         $this->info($this->option('dry-run') ? 'Dry run finished.' : "Done. {$imported} imported.");
 
         return self::SUCCESS;
+    }
+
+    /** Indonesian when its common function words outnumber English ones; the feed mixes both languages. */
+    public static function detectLang(string $html): string
+    {
+        $words = str_word_count(mb_strtolower(strip_tags($html)), 1);
+        $count = fn (array $list) => count(array_intersect($words, $list));
+
+        return $count(['yang', 'dan', 'di', 'ini', 'itu', 'dengan', 'untuk', 'tidak', 'saya'])
+            > $count(['the', 'and', 'of', 'to', 'is', 'that', 'it', 'with', 'for']) ? 'id' : 'en';
     }
 
     private function downloadImage(string $src): ?string
@@ -117,7 +128,9 @@ class ImportMedium extends Command
     {
         foreach (preg_split("/\n{2,}/", $markdown) as $block) {
             $text = trim(preg_replace('/[*_>#`\[\]]|\(https?:[^)]*\)|!\([^)]*\)/', '', $block));
-            if (mb_strlen($text) > 40 && ! str_starts_with(trim($block), '![')) {
+            // Skip the cover image and an opening epigraph (quote), so the excerpt is the writer's own words.
+            $isQuote = str_starts_with(trim($block), '>') || preg_match('/^["“]/u', $text);
+            if (mb_strlen($text) > 40 && ! str_starts_with(trim($block), '![') && ! $isQuote) {
                 return Str::limit($text, 220);
             }
         }
