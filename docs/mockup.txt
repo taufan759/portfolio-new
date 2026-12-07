@@ -1,0 +1,432 @@
+Dian Indah Abadi
+
+# Dian Indah Abadi
+**Full-Stack Website Development & AI Search Optimization**
+
+*AI-Assisted Development • Responsive Web Design • Technical SEO • LLM Discoverability*
+
+Dian Indah Abadi merupakan proyek pengembangan website korporat yang saya kerjakan dengan pendekatan *AI-assisted development*. Saya memanfaatkan AI untuk mempercepat proses pembuatan antarmuka dan struktur awal website, kemudian melakukan penyesuaian secara mandiri terhadap layout, konten, komponen, serta konsistensi tampilan agar sesuai dengan kebutuhan proyek.
+
+Pengembangan website tidak hanya berfokus pada visual dan pengalaman pengguna, tetapi juga pada bagaimana informasi dapat diakses, diindeks, dan dipahami oleh mesin pencari maupun sistem berbasis *Large Language Model* (LLM).
+
+### Engineering Highlights
+
+- **AI-Assisted Web Development** — Memanfaatkan AI untuk mempercepat implementasi awal, dilanjutkan dengan integrasi, penyelarasan konten, dan penyempurnaan secara manual.
+- **Responsive UI/UX Engineering** — Membangun antarmuka yang konsisten pada desktop, tablet, dan smartphone.
+- **Technical SEO Implementation** — Menyiapkan struktur website dan konfigurasi teknis untuk mendukung proses crawling dan indexing.
+- **LLM Discoverability** — Mengimplementasikan `llms.txt`, `llms-full.txt`, dan `ai.txt` sebagai bagian dari strategi penyediaan informasi bagi sistem AI.
+- **Crawler Configuration** — Mengatur `robots.txt` untuk memberikan instruksi akses kepada crawler yang mematuhinya.
+- **Content Structure & Optimization** — Menyelaraskan hierarki konten, navigasi, dan struktur informasi agar mudah digunakan pengunjung maupun diproses sistem otomatis.
+
+### Development Approach
+
+**AI-Generated Foundation → Manual Content Synchronization → UI Refinement → SEO & AI Crawler Configuration → Deployment**
+
+Proyek ini menunjukkan bagaimana AI dapat digunakan sebagai akselerator dalam proses software engineering, sementara kontrol terhadap implementasi, struktur informasi, kualitas antarmuka, dan hasil akhir tetap dilakukan oleh developer.
+
+**Live Website:** https://www.dianindahabadi.com
+
+
+
+# Kang Wendra
+**AI-Integrated Web Platform & Automated Content Pipeline**
+
+*Full-Stack Web Development • AI Integration • Content Automation • Responsive UI Engineering*
+
+Kang Wendra merupakan proyek pengembangan website personal branding dengan pendekatan *full-stack engineering*, menggabungkan antarmuka visual sinematik dengan sistem pengelolaan konten berbasis AI.
+
+Saya mengembangkan website dengan fokus pada pengalaman pengguna, konsistensi visual, struktur informasi, dan integrasi backend yang mendukung pengolahan konten secara otomatis.
+
+Salah satu implementasi utama dalam proyek ini adalah **AI-powered content processing pipeline**, yang memungkinkan sistem mengambil referensi konten dari sumber eksternal melalui sitemap, memproses informasi menggunakan model AI, dan menghasilkan versi tulisan yang telah disusun ulang untuk kebutuhan pengelolaan konten.
+
+### Engineering Highlights
+
+- **Full-Stack Web Development** — Pengembangan antarmuka dan integrasi backend dalam satu sistem website.
+- **Cinematic Responsive Interface** — Implementasi layout editorial dengan visual berlapis, tipografi kontras, dan komposisi responsif.
+- **Sitemap-Driven Content Discovery** — Pemanfaatan sitemap sebagai sumber URL untuk proses penemuan dan pengambilan konten secara terstruktur.
+- **Automated Content Extraction** — Pipeline pengambilan dan ekstraksi konten dari halaman sumber untuk diproses lebih lanjut.
+- **LLM-Based Content Transformation** — Integrasi model AI untuk melakukan parafrasa, restrukturisasi, dan penyesuaian format tulisan.
+- **Content Processing Pipeline** — Penggabungan tahapan discovery, extraction, AI transformation, dan output preparation dalam alur pemrosesan yang terintegrasi.
+- **Backend Workflow Integration** — Integrasi proses otomatisasi konten dengan sistem pengelolaan website.
+
+### Development Architecture
+
+**Sitemap Discovery → URL Processing → Content Extraction → LLM Transformation → Structured Output → Content Management**
+
+Arsitektur ini dirancang untuk mengurangi pekerjaan repetitif dalam pengelolaan konten, sekaligus menjaga fleksibilitas penyesuaian hasil sebelum digunakan.
+
+Proyek ini merepresentasikan implementasi AI sebagai bagian dari infrastruktur aplikasi, bukan sekadar fitur chatbot atau generator teks pada antarmuka.
+
+**Live Website:** https://kangwendra.com/
+
+
+
+# dbrandAInalize
+**AI-Powered Social Listening & Brand Intelligence Platform**
+
+*Full-Stack Development • Multi-Source Data Monitoring • Sentiment Analytics • AI Insights • Conversational Intelligence*
+
+dbrandAInalize merupakan platform *digital intelligence* yang saya kembangkan untuk kebutuhan analisis reputasi dan pemantauan percakapan publik terkait Pertamina.
+
+Sistem ini mengintegrasikan informasi dari berbagai kanal digital, termasuk media berita, media sosial, blog, dan website, ke dalam dashboard analitik terpusat. Data yang dikumpulkan kemudian digunakan untuk memetakan sentimen positif, negatif, dan netral, mengidentifikasi isu reputasi, serta menyajikan informasi yang dapat mendukung pengambilan keputusan.
+
+Selain visualisasi data, saya mengintegrasikan kemampuan AI untuk menghasilkan *executive insights*, interpretasi risiko, rekomendasi strategis, dan interaksi berbasis bahasa alami melalui chatbot.
+
+### Engineering Highlights
+
+- **Multi-Source Social Listening** — Pengembangan sistem pemantauan percakapan publik dari berbagai sumber digital dengan dukungan pencarian dan penyaringan data.
+- **Sentiment Analytics Engine** — Pengolahan dan klasifikasi sentimen positif, negatif, serta netral untuk analisis persepsi publik.
+- **AI Executive Intelligence** — Integrasi AI untuk menyusun ringkasan eksekutif, temuan utama, interpretasi risiko, dan rekomendasi berbasis dataset analisis.
+- **Interactive Analytics Dashboard** — Implementasi visualisasi tren sentimen, distribusi platform, analisis produk, dan indikator reputasi.
+- **Audience Intelligence** — Penyajian estimasi segmentasi audiens berdasarkan karakteristik demografis dan ketertarikan.
+- **Knowledge-Grounded AI Assistant** — Pengembangan chatbot yang menggunakan konteks pengetahuan dari dataset pemantauan periode April–Juni 2026 untuk menjawab pertanyaan dan membantu interpretasi data.
+- **Media & Source Intelligence** — Pengelompokan sumber pemberitaan serta analisis kontribusi media terhadap percakapan publik.
+- **Risk & Crisis Monitoring** — Penyajian indikator risiko, isu dominan, dan potensi eskalasi sentimen negatif.
+
+### AI Knowledge Architecture
+
+**Monitoring Dataset → Data Processing → Sentiment & Insight Analysis → Knowledge Context → AI Assistant**
+
+Basis pengetahuan chatbot disusun dari data analisis yang tersedia selama periode April–Juni 2026. Integrasi ini memungkinkan pengguna mengajukan pertanyaan terkait tren sentimen, isu reputasi, persepsi publik, dan hasil pemantauan melalui antarmuka percakapan.
+
+### Engineering Value
+
+Proyek ini menggabungkan pengembangan aplikasi web, pengolahan data lintas sumber, analitik visual, dan integrasi model AI ke dalam satu sistem *decision-support*.
+
+Fokus pengembangannya bukan hanya menampilkan data, tetapi mengubah kumpulan percakapan publik menjadi informasi yang lebih terstruktur, mudah ditelusuri, dan dapat digunakan untuk mendukung analisis reputasi.
+
+**Platform:** https://sentiment.raycorp.id/
+
+
+
+# Apotek Parahyangan Suite
+**Responsive Pharmacy Website Development**
+
+*Frontend Development • Responsive Web Design • UI Implementation • Business Website*
+
+Apotek Parahyangan Suite merupakan proyek pengembangan website bisnis yang saya kerjakan untuk membangun identitas digital apotek melalui antarmuka yang modern, responsif, dan mudah digunakan.
+
+Saya mengimplementasikan desain website dengan pendekatan *clean and minimal*, menggabungkan identitas visual brand, tipografi, navigasi intuitif, dan penyajian informasi yang terstruktur.
+
+Pengembangan difokuskan pada pengalaman pengguna di berbagai perangkat, sekaligus mempermudah pengunjung dalam mengakses informasi layanan, lokasi, jam operasional, dan saluran komunikasi apotek.
+
+### Key Implementations
+
+- **Responsive UI Development** — Implementasi antarmuka yang menyesuaikan ukuran layar desktop, tablet, dan mobile.
+- **Multi-Page Website Architecture** — Pengembangan empat halaman utama dengan navigasi yang konsisten.
+- **Component-Based Interface** — Penyusunan komponen antarmuka yang dapat digunakan kembali untuk menjaga konsistensi desain.
+- **Contact Form Integration** — Implementasi formulir kontak untuk mempermudah komunikasi pengunjung.
+- **Location & Maps Integration** — Integrasi peta digital untuk membantu pengunjung menemukan lokasi apotek.
+- **Direct Communication Access** — Penyediaan akses komunikasi melalui WhatsApp dan media sosial.
+- **Brand-Focused UI** — Implementasi sistem visual dengan palet pink, plum, dan putih yang konsisten dengan identitas apotek.
+
+### Development Focus
+
+**UI Implementation → Responsive Layout → Page Integration → Functional Testing → Deployment**
+
+Proyek ini menunjukkan kemampuan saya dalam menerjemahkan kebutuhan bisnis menjadi website yang fungsional, memiliki identitas visual yang konsisten, dan dapat diakses melalui berbagai perangkat.
+
+**Live Website:** https://apotekparahyangansuite.com/
+
+
+
+# DERMOND Official
+**Custom Link-in-Bio Website with Video Background**
+
+*Frontend Development • Responsive UI • Video Background Integration • Custom Web Design*
+
+DERMOND Official merupakan proyek pengembangan *custom link-in-bio website* yang saya bangun sebagai alternatif dari platform tautan siap pakai seperti Linktree.
+
+Saya mengimplementasikan antarmuka dengan identitas visual khusus, menggunakan *video background*, lapisan transparan, serta komponen tautan interaktif untuk menghadirkan pengalaman yang lebih personal dan sesuai karakter brand.
+
+Website ini menghubungkan berbagai kanal digital dalam satu halaman, mulai dari toko online, marketplace, media sosial, lokasi toko fisik, hingga kontak langsung.
+
+### Key Implementations
+
+- **Custom Link-in-Bio Development** — Pengembangan halaman tautan dengan desain dan struktur yang dapat disesuaikan dengan identitas brand.
+- **Video Background Integration** — Implementasi latar video dengan overlay untuk menjaga keterbacaan konten.
+- **Responsive UI** — Layout yang dioptimalkan untuk penggunaan smartphone maupun desktop.
+- **Custom Interactive Components** — Pengembangan kartu tautan, ikon, dan efek interaksi.
+- **Centralized Link Navigation** — Pengelompokan tautan berdasarkan kategori untuk memudahkan akses pengguna.
+- **Brand-Focused Design** — Penerapan identitas visual DERMOND melalui warna, tipografi, dan elemen antarmuka.
+
+### Development Focus
+
+**Custom UI Design → Video Integration → Responsive Implementation → Link Configuration → Deployment**
+
+Proyek ini menunjukkan kemampuan saya membangun solusi web sederhana dengan fleksibilitas desain yang lebih tinggi dibandingkan template *link-in-bio* standar.
+
+**Live Website:** https://official.dermond.id/
+
+
+
+# Raylife
+**AI & Wellness Discovery Hub**
+
+*Frontend Development • Platform Integration • Content Discovery • Product Navigation • Ecosystem Architecture*
+
+Raylife merupakan platform web yang saya kembangkan sebagai pusat navigasi digital untuk ekosistem *beauty, skincare,* dan *wellness*. Alih-alih mengadopsi model marketplace konvensional, platform ini dirancang sebagai *discovery layer* yang menghubungkan pengguna dengan berbagai AI tools, konten edukatif, dan katalog produk melalui satu antarmuka terintegrasi.
+
+Saya mengimplementasikan struktur website yang mengutamakan kemudahan eksplorasi, mulai dari akses ke Skin Analyzer, Wellness AI, AI Specialists, dan Product Concept hingga artikel serta rekomendasi produk. Setiap bagian disusun untuk membentuk alur pengguna yang jelas, dari mengenali kebutuhan hingga menemukan solusi yang relevan.
+
+### Key Implementations
+
+- **AI Tools Integration** — Menghubungkan beberapa aplikasi AI spesialis melalui satu titik akses yang terstruktur.
+- **Centralized Discovery Architecture** — Membangun antarmuka navigasi yang menyatukan tools, artikel, dan produk tanpa mengharuskan seluruh layanan berada dalam satu aplikasi.
+- **Product Discovery Interface** — Mengimplementasikan katalog produk dengan informasi, kategori, harga, dan navigasi menuju platform penjualan.
+- **Content & Editorial Integration** — Menampilkan artikel skincare dan wellness sebagai bagian dari perjalanan eksplorasi pengguna.
+- **Responsive Frontend Development** — Mengembangkan antarmuka berbasis komponen dengan layout adaptif dan konsistensi visual.
+- **Conversational Entry Point** — Menghadirkan akses Raybot sebagai titik interaksi pengguna untuk pertanyaan terkait skincare, wellness, dan produk.
+- **Cross-Platform Navigation** — Mengatur perpindahan pengguna dari Raylife ke layanan AI dan Raystore melalui jalur navigasi yang konsisten.
+
+### Platform Flow
+
+**User Discovery → AI Tools & Educational Content → Product Exploration → Raystore**
+
+### Engineering Value
+
+Raylife memperlihatkan pendekatan pengembangan platform yang modular dan berorientasi pada integrasi ekosistem. Dengan memisahkan fungsi eksplorasi dari proses transaksi, setiap layanan dapat memiliki fokus pengembangan yang lebih jelas tanpa mengorbankan kesinambungan pengalaman pengguna.
+
+**Live Website:** https://raylife.id/
+
+
+
+# Lain Dunia — Harry Pantja
+**Immersive Horror Storytelling & Community Platform**
+
+*Web Development • UI/UX Engineering • Editorial Platform • Content Integration • Community Submission*
+
+Lain Dunia adalah platform digital bertema horor dan investigasi yang saya kembangkan untuk menghadirkan kembali identitas Lain Dunia bersama Harry Pantja dalam pengalaman web yang lebih modern dan imersif. Website ini menggabungkan arsip cerita, konten video, profil tokoh, dan kontribusi komunitas dalam satu ekosistem editorial.
+
+Pendekatan desainnya tidak mengikuti pola blog konvensional. Saya membangun antarmuka dengan konsep *classified archives*, menggunakan palet warna gelap, tipografi khusus, komposisi editorial, dan gaya bahasa naratif yang konsisten untuk menciptakan atmosfer misterius di setiap halaman.
+
+Di sisi fungsional, platform menyediakan eksplorasi cerita berdasarkan kategori, akses ke konten investigasi dan video YouTube, serta sistem pengiriman cerita dari pengunjung. Fitur *Submit Story* memungkinkan pengguna mengirim pengalaman pribadi beserta informasi pendukung untuk melalui proses kurasi sebelum berpotensi dipublikasikan.
+
+### Key Implementations
+
+- **Custom Horror UI/UX** — Mengembangkan identitas visual khusus melalui tipografi, warna, hierarki konten, dan komposisi yang membangun atmosfer horor.
+- **Editorial Content Architecture** — Menyusun struktur *Cases* dan *Explore* untuk menampilkan cerita serta konten investigasi dalam format yang mudah dijelajahi.
+- **Community Story Submission** — Mengimplementasikan antarmuka pengiriman cerita dengan identitas pengirim, lokasi kejadian, narasi, informasi kontak, dan lampiran pendukung.
+- **Content Categorization & Filtering** — Menyediakan navigasi kategori untuk memisahkan cerita pengalaman dan konten investigasi visual.
+- **YouTube Content Integration** — Menghubungkan konten video Lain Dunia dengan pengalaman eksplorasi di dalam website.
+- **Character-Focused Storytelling** — Mengembangkan halaman Harry Pantja dengan narasi profil, perjalanan karier berbentuk *timeline*, dan pendekatan visual sinematik.
+- **Consistent Narrative Design** — Menjaga keselarasan antara *microcopy*, judul, tombol, dan elemen antarmuka agar seluruh website terasa sebagai bagian dari satu dunia cerita.
+
+### User Journey
+
+**Discover → Explore Cases & Videos → Read Stories → Submit Experience → Editorial Curation**
+
+### Engineering Value
+
+Proyek ini menunjukkan kemampuan saya menerjemahkan identitas kreatif menjadi platform web dengan struktur konten dan interaksi yang terarah. Tantangannya bukan hanya membuat desain yang menarik, tetapi menjaga konsistensi pengalaman antara halaman editorial, konten multimedia, dan partisipasi pengguna.
+
+**Live Website:** https://www.laindunia.com/
+
+
+
+# Ray Academy
+**Online Learning & Course Management Platform**
+
+*Full-Stack Web Development • Learning Platform • Content Management • Payment Gateway Integration*
+
+Ray Academy merupakan platform pembelajaran online yang saya kembangkan untuk menghubungkan peserta dengan berbagai program kursus, instruktur profesional, dan konten edukasi dalam satu sistem terintegrasi.
+
+Berbeda dari website informasional biasa, Ray Academy memiliki dua sisi utama: antarmuka publik untuk eksplorasi kursus dan artikel, serta dashboard administrasi untuk pengelolaan operasional platform.
+
+Saya mengembangkan struktur website yang memungkinkan pengguna menjelajahi kelas berdasarkan kategori, menemukan materi pembelajaran, dan melakukan transaksi melalui integrasi payment gateway Midtrans. Di sisi administrasi, tersedia pengelolaan kursus, materi pelajaran, artikel, kategori, pengguna, serta pembayaran.
+
+### Key Implementations
+
+- **Course Management System** — Pengelolaan kursus, kategori, dan materi pembelajaran.
+- **Midtrans Payment Integration** — Integrasi payment gateway untuk mendukung transaksi pembelian kursus.
+- **Article Content Management** — Sistem pengelolaan artikel, kategori, tag, dan penjadwalan publikasi.
+- **Admin Dashboard** — Dashboard operasional dengan statistik pengguna, kursus, pendaftaran, dan konten.
+- **User Management** — Pengelolaan akun pengguna melalui panel administrasi.
+- **Course Discovery** — Katalog kursus dengan kategori, informasi instruktur, dan harga.
+- **Responsive Web Interface** — Antarmuka yang dirancang untuk berbagai ukuran layar.
+
+### Platform Architecture
+
+**Public Website → Course Discovery → Enrollment & Payment → Learning Access**
+
+**Admin Dashboard → Course Management → Content Management → User & Payment Administration**
+
+### Engineering Value
+
+Proyek ini menunjukkan kemampuan saya mengembangkan aplikasi web yang menggabungkan pengalaman pengguna, pengelolaan data, operasional administrasi, dan integrasi layanan pembayaran pihak ketiga.
+
+**Live Website:** https://rayacademy.id/
+
+
+
+# Custom Photo Booth — Rayandra
+**Web-Based Photo Booth & Customizable Event Management System**
+
+*Full-Stack Web Development • Camera Integration • Image Processing • Admin Dashboard • WhatsApp Sharing*
+
+Custom Photo Booth merupakan aplikasi photobooth berbasis web yang saya kembangkan untuk kebutuhan aktivasi brand dan event. Aplikasi ini memungkinkan pengunjung mengambil dua foto langsung melalui kamera perangkat, memilih frame dan filter, lalu menyimpan atau membagikan hasil foto dalam bentuk photo strip.
+
+Berbeda dari photobooth dengan desain tetap, sistem ini dilengkapi dashboard administrasi yang memungkinkan penyelenggara menyesuaikan identitas brand, frame, warna, dan elemen tampilan tanpa perlu mengubah kode aplikasi setiap kali digunakan untuk event berbeda.
+
+### Key Implementations
+
+- **Browser-Based Camera Capture** — Pengambilan dua foto langsung melalui kamera browser.
+- **Photo Strip Generation** — Penggabungan hasil foto ke dalam satu desain strip vertikal.
+- **Custom Frame Management** — Upload frame baru, pengelolaan koleksi frame, dan pemilihan frame aktif melalui admin panel.
+- **Photo Filters** — Pilihan filter Normal, Black & White, Retro, dan Cerah.
+- **Brand Customization** — Pengaturan nama brand, akun media sosial, logo header, dan warna antarmuka.
+- **Admin Dashboard** — Pengelolaan hasil foto, pengaturan frame, dan konfigurasi tampilan.
+- **WhatsApp & QR Sharing** — Penyediaan opsi pengiriman hasil foto melalui WhatsApp dan akses melalui QR Code.
+- **Step-by-Step User Experience** — Alur penggunaan terstruktur dari pengambilan foto hingga penyelesaian.
+
+### Application Workflow
+
+**Camera Capture → Frame & Filter Selection → Photo Strip Generation → Save & Share**
+
+### Engineering Value
+
+Proyek ini menunjukkan kemampuan saya membangun aplikasi web interaktif yang memanfaatkan kamera perangkat, memproses hasil gambar, serta menyediakan konfigurasi visual melalui dashboard administrasi.
+
+Dengan pendekatan yang fleksibel, aplikasi dapat digunakan kembali untuk berbagai event dan kebutuhan brand tanpa harus membangun photobooth baru dari awal.
+
+**Live Website:** https://photobooth.rayandra.com/
+
+
+
+# Baleide — AI-Powered Digital Bookstore & E-Commerce Platform
+
+**Full-Stack E-Commerce • AI Book Recommendation • Midtrans Payment Gateway • Digital Content Management**
+
+Baleide adalah platform penjualan ebook digital berbasis web yang saya kembangkan dengan menggabungkan sistem e-commerce, manajemen konten, pembayaran online melalui Midtrans, dan chatbot rekomendasi buku berbasis AI.
+
+Platform ini memungkinkan pengguna menjelajahi katalog ebook, mencari buku berdasarkan kebutuhan, menambahkan produk ke keranjang, menyelesaikan transaksi secara online, serta membaca ebook berformat PDF langsung melalui website.
+
+Selain pengalaman belanja konvensional, Baleide menghadirkan AI Book Assistant yang membantu pengguna menemukan buku berdasarkan topik atau minat mereka. Chatbot menggunakan model AI yang diarahkan melalui *system prompt* dan diintegrasikan dengan informasi katalog buku, sehingga dapat memberikan rekomendasi yang relevan dengan produk yang tersedia.
+
+### Key Features
+
+**AI-Powered Book Recommendation**
+
+Chatbot berbasis AI yang mampu memahami permintaan pengguna dalam bahasa natural dan memberikan rekomendasi buku berdasarkan katalog yang tersedia, termasuk informasi judul, penulis, harga, dan gambaran isi buku.
+
+**Midtrans Payment Integration**
+
+Integrasi payment gateway Midtrans untuk mendukung proses pembayaran online dan pembaruan status transaksi melalui alur pembayaran yang terhubung dengan sistem.
+
+**Digital Ebook Reader**
+
+Fitur membaca ebook dalam format PDF langsung melalui website, sehingga pengguna dapat mengakses konten digital tanpa memerlukan aplikasi pembaca terpisah.
+
+**E-Commerce Shopping Experience**
+
+Sistem katalog ebook dengan kategori, pencarian produk, halaman detail buku, keranjang belanja, voucher atau diskon, dan alur checkout.
+
+**Admin Dashboard & Analytics**
+
+Dashboard administratif untuk memantau jumlah pelanggan, koleksi ebook, transaksi, pendapatan, distribusi kategori, serta aktivitas penjualan melalui grafik dan ringkasan data.
+
+**Transaction Management**
+
+Pengelolaan riwayat transaksi dengan pencarian, filter status pembayaran, rentang tanggal, detail pesanan, dan fitur pencetakan laporan.
+
+**Content & Catalog Management**
+
+Panel admin untuk mengelola ebook, kategori, pengguna, voucher, artikel, kategori artikel, dan tag konten.
+
+### AI Integration Highlight
+
+Salah satu fitur utama Baleide adalah integrasi model AI sebagai asisten rekomendasi buku.
+
+Ketika pengguna mengajukan pertanyaan seperti *“Sarankan saya buku tentang AI”*, chatbot dapat mengidentifikasi kebutuhan pengguna dan merekomendasikan sejumlah ebook yang tersedia di platform, lengkap dengan informasi yang membantu proses pemilihan.
+
+Pendekatan ini mengubah katalog konvensional menjadi pengalaman pencarian berbasis percakapan, sehingga pengguna tidak harus mengetahui judul buku terlebih dahulu untuk menemukan bacaan yang relevan.
+
+### System Architecture
+
+**Customer Journey**
+
+Book Discovery → AI Recommendation / Catalog Search → Shopping Cart → Checkout → Midtrans Payment → Digital Ebook Access
+
+**Admin Workflow**
+
+Catalog Management → Order Monitoring → Payment Status Tracking → Sales Analytics → Transaction Reporting
+
+### Project Highlights
+
+- Mengembangkan platform penjualan ebook dengan antarmuka pelanggan dan dashboard admin.
+- Mengintegrasikan chatbot AI berbasis *system prompt* dengan konteks katalog buku.
+- Mengimplementasikan pembayaran online menggunakan Midtrans.
+- Menyediakan pengalaman membaca ebook PDF melalui website.
+- Membangun sistem pengelolaan produk digital, transaksi, promosi, dan konten.
+- Menghadirkan dashboard analitik untuk mendukung pemantauan operasional penjualan.
+
+**Live Website:** https://baleide.my.id/
+
+
+
+# Cantik.AI — AI Wellness Analyzer
+**Adaptive AI Consultation & Personalized Wellness Recommendation System**
+
+*AI Integration • n8n Workflow Automation • Conversational UX • Dynamic Question Generation • Personalized Recommendations*
+
+Cantik.AI Wellness Analyzer adalah aplikasi konsultasi wellness berbasis web yang saya kembangkan dengan pendekatan percakapan adaptif. Sistem ini menggabungkan formulir interaktif lima tahap dengan model AI yang diintegrasikan melalui n8n untuk menghasilkan pertanyaan lanjutan berdasarkan jawaban pengguna.
+
+Berbeda dari kuesioner konvensional yang menggunakan alur pertanyaan tetap, aplikasi ini memungkinkan pengguna menjelaskan keluhannya menggunakan bahasa sehari-hari. Respons AI kemudian disesuaikan dengan konteks jawaban tersebut sehingga proses konsultasi terasa lebih natural dan personal.
+
+### Key Features & Implementation
+
+- **Adaptive AI Questioning** — Pertanyaan lanjutan dihasilkan berdasarkan input pengguna, bukan sekadar percabangan formulir statis.
+- **Natural Language Input** — Pengguna dapat menyampaikan keluhan dengan kata-katanya sendiri.
+- **n8n AI Integration** — Integrasi model AI melalui workflow n8n untuk memproses jawaban dan menghasilkan respons kontekstual.
+- **Five-Step Consultation** — Alur konsultasi lima tahap dengan pengalaman pengguna yang terstruktur.
+- **Personalized Wellness Report** — Hasil berupa skor wellness, ringkasan kondisi, analisis, dan area yang perlu diperhatikan.
+- **Actionable Recommendations** — Saran aktivitas, kebiasaan sehari-hari, serta nutrisi berdasarkan hasil asesmen.
+- **Contextual Product Recommendation** — Sistem dirancang untuk mencocokkan hasil analisis dengan katalog produk wellness yang dikonfigurasi.
+- **Mobile-Friendly Interface** — Antarmuka responsif yang dirancang untuk konsultasi melalui perangkat seluler.
+
+### How It Works
+
+**User Input → AI Processing via n8n → Contextual Follow-Up Questions → Wellness Assessment → Personalized Report → Product Matching**
+
+### Technical Highlight
+
+Tantangan utama proyek ini adalah menghubungkan antarmuka konsultasi dengan AI agar setiap pertanyaan tetap relevan terhadap konteks percakapan, sambil mempertahankan struktur asesmen lima tahap.
+
+Sistem juga dirancang agar hasil asesmen dapat digunakan sebagai konteks rekomendasi produk, sehingga AI tidak hanya menghasilkan respons percakapan, tetapi mendukung pengalaman pengguna dari konsultasi hingga eksplorasi solusi wellness.
+
+**Live Project:** https://wellness.cantik.ai/wellness
+
+*Catatan: Aplikasi ini merupakan alat asesmen wellness berbasis AI, bukan pengganti diagnosis atau konsultasi medis profesional.*
+
+
+
+### AI Product Concept Simulator
+
+**AI-Powered Cosmetic Product Development & Market Intelligence**
+
+**Live Project:** https://product-concept.lunaray.id/simulator
+
+AI Product Concept Simulator adalah aplikasi berbasis AI yang membantu calon pemilik brand, investor, dan pelaku industri kosmetik mengembangkan ide produk menjadi konsep yang lebih matang sebelum memasuki tahap riset dan produksi.
+
+Platform ini menyediakan alur simulasi lima tahap, mulai dari identitas produk, deskripsi dan pemilihan bahan aktif, spesifikasi kemasan, perhitungan harga, hingga pratinjau mockup produk.
+
+**Fitur utama:**
+
+- **Structured Product Brief** — Mengumpulkan kebutuhan produk, target konsumen, fungsi, karakteristik formulasi, dan preferensi kemasan.
+- **AI-Generated Product Concept** — Menghasilkan deskripsi produk, cara penggunaan, serta konsep positioning berdasarkan input pengguna.
+- **Ingredient & Scientific Intelligence** — Menyajikan informasi bahan aktif, fungsi, pertimbangan keamanan, dan referensi jurnal ilmiah untuk ditinjau lebih lanjut.
+- **Competitor & Market Intelligence** — Menyediakan perbandingan produk kompetitor, estimasi harga, segmentasi pasar, peluang, dan risiko bisnis.
+- **Cost & Pricing Simulation** — Menghitung estimasi COGS, rekomendasi harga jual, dan margin berdasarkan komponen biaya.
+- **AI Marketing Content** — Menghasilkan headline, copywriting, caption media sosial, dan arahan visual produk.
+- **Product Mockup Preview** — Menampilkan pratinjau sederhana berdasarkan pilihan kemasan dan warna.
+- **PDF & WhatsApp Sharing** — Memungkinkan hasil simulasi diunduh, dicetak, dan dibagikan untuk diskusi lanjutan dengan tim R&D atau mitra manufaktur.
+
+**Development Focus**
+
+AI integration, multi-step form workflow, structured data processing, dynamic report generation, market intelligence presentation, pricing calculation, dan integrasi alur konsultasi melalui WhatsApp.
+
+**Project Value**
+
+Mengubah proses eksplorasi ide kosmetik yang sebelumnya tersebar dalam berbagai diskusi dan dokumen menjadi satu alur digital yang terstruktur, sehingga pengguna memiliki bahan awal yang lebih jelas untuk pengambilan keputusan dan konsultasi pengembangan produk.
+
+*Catatan: Output AI merupakan simulasi dan rekomendasi awal. Validasi formulasi, keamanan, klaim produk, data pasar, serta kelayakan produksi tetap memerlukan pemeriksaan ahli dan sumber yang relevan.*

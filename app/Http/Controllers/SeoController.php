@@ -125,7 +125,7 @@ class SeoController extends Controller
                     foreach ($e['locales'] as $alt) {
                         $xml .= '<xhtml:link rel="alternate" hreflang="'.$alt.'" href="'.e($this->link($e['name'], $e['params'], $alt)).'"/>';
                     }
-                    $xml .= '<xhtml:link rel="alternate" hreflang="x-default" href="'.e($this->link($e['name'], $e['params'], 'en')).'"/>';
+                    $xml .= '<xhtml:link rel="alternate" hreflang="x-default" href="'.e($e['name'] === 'home' ? Seo::origin().'/' : $this->link($e['name'], $e['params'], 'en')).'"/>';
                 }
 
                 $xml .= "</url>\n";

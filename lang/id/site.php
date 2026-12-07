@@ -9,7 +9,7 @@ return [
     ],
     'seo' => [
         'default_title' => 'Muhammad Taufan Akbar — Software Engineer, Penggiat AI & Kreator Konten | Bandung, Indonesia',
-        'default_description' => 'Portofolio Muhammad Taufan Akbar, software engineer di Lunaray Beauty Factory, Bandung. Pengembangan web dan aplikasi dengan Laravel dan React, produk AI (chatbot, social listening, analisis wellness adaptif), otomasi n8n, pembayaran Midtrans, dan SEO teknis.',
+        'default_description' => 'Portofolio Muhammad Taufan Akbar, software engineer di Lunaray Beauty Factory, Bandung. Full-stack untuk web, aplikasi desktop, dan sistem AI (React, Next.js, Node.js, Laravel, Rust), produk AI (chatbot, social listening, analisis wellness adaptif), otomasi n8n, pembayaran Midtrans, dan SEO teknis.',
         'job_title' => 'Software Engineer, Penggiat AI & Kreator Konten',
     ],
     'profile' => [
@@ -52,7 +52,7 @@ return [
         'story' => 'Latar belakang',
         'focus' => 'Bidang fokus',
         'focus_items' => [
-            ['Rekayasa perangkat lunak', 'Aplikasi web, aplikasi, dan alat internal, dengan antarmuka yang dirancang di Figma, dari perancangan basis data dan pembayaran hingga rilis, terutama dengan Laravel, React, dan Node.js.'],
+            ['Rekayasa perangkat lunak', 'Aplikasi web, aplikasi, dan alat internal, dengan antarmuka yang dirancang di Figma, dari perancangan basis data dan pembayaran hingga rilis. Stack mengikuti kebutuhan proyek: React, Next.js, Node.js, Laravel, Python, atau Rust.'],
             ['Integrasi AI', 'Chatbot berbasis data nyata, konsultasi AI yang adaptif, dan analitik dengan insight AI, ditambahkan ketika benar-benar menyelesaikan masalah.'],
             ['Otomasi dan pipeline data', 'Alur kerja di n8n dan pipeline yang mengumpulkan, mengolah, dan menerbitkan konten secara otomatis, misalnya dari sitemap.'],
             ['Visibilitas di pencarian, answer engine, dan AI', 'SEO teknis dan LLM discoverability: data terstruktur, sitemap, robots.txt, llms.txt, dan ai.txt.'],
@@ -71,9 +71,9 @@ return [
         'faq' => 'Pertanyaan yang sering diajukan',
         'faq_items' => [
             ['Siapa Muhammad Taufan Akbar?', 'Muhammad Taufan Akbar adalah software engineer dan penggiat AI yang berbasis di Bandung, Jawa Barat, Indonesia, dan bekerja di Lunaray Beauty Factory. Pekerjaannya mencakup aplikasi web dan aplikasi, produk AI seperti chatbot dan konsultasi adaptif, otomasi alur kerja, pembayaran online, dan praktik machine learning.'],
-            ['Apa yang dikerjakan Muhammad Taufan Akbar?', 'Perangkat lunak untuk web dan aplikasi, terutama dengan Laravel, React, dan Node.js; produk AI seperti platform social listening, AI wellness analyzer, dan simulator konsep produk; chatbot berbasis model AI; otomasi dengan n8n dan pipeline konten yang membaca sitemap; serta pembayaran online dengan Midtrans.'],
+            ['Apa yang dikerjakan Muhammad Taufan Akbar?', 'Perangkat lunak full-stack untuk web, desktop, dan event (React, Next.js, Node.js, Laravel, Rust); produk AI seperti platform social listening, AI wellness analyzer, dan simulator konsep produk; chatbot berbasis model AI; otomasi dengan n8n dan pipeline konten yang membaca sitemap; serta pembayaran online dengan Midtrans.'],
             ['Proyek mana yang menunjukkan pekerjaan AI?', 'dbrandAInalize (social listening dan brand intelligence berbasis AI), Cantik.AI Wellness Analyzer (konsultasi AI adaptif lewat n8n), AI Product Concept Simulator, Baleide (toko ebook dengan asisten rekomendasi AI), dan Kang Wendra (pipeline konten AI). Masing-masing punya halaman studi kasus di menu Proyek.'],
-            ['Teknologi apa yang digunakan?', 'Laravel, PHP, dan MySQL untuk back end; React, Node.js, dan Express untuk aplikasi modern; Tailwind CSS dan Bootstrap untuk tampilan; Figma untuk desain; Midtrans untuk pembayaran; n8n untuk otomasi; dan Kaggle untuk latihan machine learning.'],
+            ['Teknologi apa yang digunakan?', 'React, Next.js, dan Vite untuk front end; Node.js, Express, Laravel/PHP, dan MySQL untuk back end; Rust (Tauri) untuk aplikasi desktop; Python untuk machine learning; Gemini dan model AI lain untuk fitur AI; Docker untuk rilis; Tailwind CSS dan Bootstrap untuk tampilan; Figma untuk desain; Midtrans untuk pembayaran; n8n untuk otomasi; dan Kaggle untuk latihan machine learning.'],
             ['Apakah berpengalaman dengan pembayaran online?', 'Ya. Baleide, Ray Academy, Adaptable Consulting (tiket event), dan MiemieBrownie menerima pembayaran online lewat payment gateway Midtrans.'],
             ['Di mana Muhammad Taufan Akbar berdomisili?', 'Di Bandung, Jawa Barat, Indonesia, bekerja di Lunaray Beauty Factory. Kolaborasi dengan orang di tempat lain dilakukan secara jarak jauh, dalam bahasa Indonesia maupun Inggris.'],
             ['Apakah kodenya terbuka?', 'Ya. Proyek dipublikasikan di GitHub (github.com/taufan759), dengan repositori publik sejak 2023 dan aktivitas di 2026.'],
@@ -82,7 +82,7 @@ return [
     ],
     'projects' => [
         'title' => 'Proyek — Muhammad Taufan Akbar',
-        'description' => 'Proyek pilihan pengembangan web, desain UI/UX, dan AI oleh Muhammad Taufan Akbar: e-commerce, pendidikan, sistem pemerintahan, dan lainnya, dibangun dengan Laravel dan React.',
+        'description' => 'Proyek pilihan pengembangan web, desain UI/UX, dan AI oleh Muhammad Taufan Akbar: e-commerce, pendidikan, sistem pemerintahan, dan lainnya, dengan React, Next.js, Node.js, Laravel, dan Rust.',
         'eyebrow' => 'Proyek', 'h1' => 'Proyek',
         'lead' => 'Pilihan aplikasi web, desain antarmuka, dan produk berbantuan AI yang dibangun untuk klien maupun sebagai bagian dari proses belajar berkelanjutan.',
         'all' => 'Semua', 'fullstack' => 'Pengembangan web', 'uiux' => 'Desain UI/UX', 'ai' => 'Integrasi AI',

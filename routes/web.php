@@ -14,7 +14,7 @@ use App\Http\Middleware\SetLocale;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
-// "/" sends visitors to their language: saved choice, then browser language, then Indonesian.
+// "/" (x-default for the home page) sends visitors to their language: saved choice, then browser language, then Indonesian.
 Route::get('/', function (Request $request) {
     $saved = $request->cookie('lang');
     $locale = in_array($saved, SetLocale::LOCALES, true)

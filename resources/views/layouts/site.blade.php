@@ -39,7 +39,7 @@
 @unless ($onlyLocale)
 <link rel="alternate" hreflang="id" href="{{ \App\Support\Seo::absolute($urlFor('id')) }}" />
 <link rel="alternate" hreflang="en" href="{{ \App\Support\Seo::absolute($urlFor('en')) }}" />
-<link rel="alternate" hreflang="x-default" href="{{ \App\Support\Seo::absolute($urlFor('en')) }}" />
+<link rel="alternate" hreflang="x-default" href="{{ request()->routeIs('home') ? \App\Support\Seo::origin().'/' : \App\Support\Seo::absolute($urlFor('en')) }}" />
 @endunless
 <link rel="alternate" type="application/rss+xml" title="{{ config('site.name') }}" href="{{ \App\Support\Seo::origin() }}/feed.xml" />
 <meta property="og:site_name" content="{{ config('site.name') }}" />

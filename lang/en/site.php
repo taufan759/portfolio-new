@@ -9,7 +9,7 @@ return [
     ],
     'seo' => [
         'default_title' => 'Muhammad Taufan Akbar — Software Engineer, AI Enthusiast & Content Creator | Bandung, Indonesia',
-        'default_description' => 'Portfolio of Muhammad Taufan Akbar, a software engineer at Lunaray Beauty Factory in Bandung, Indonesia. Web and app development with Laravel and React, AI products (chatbots, social listening, adaptive wellness analysis), n8n automation, Midtrans payments and technical SEO.',
+        'default_description' => 'Portfolio of Muhammad Taufan Akbar, a software engineer at Lunaray Beauty Factory in Bandung, Indonesia. Full-stack work across web, desktop apps and AI systems (React, Next.js, Node.js, Laravel, Rust), AI products (chatbots, social listening, adaptive wellness analysis), n8n automation, Midtrans payments and technical SEO.',
         'job_title' => 'Software Engineer, AI Enthusiast & Content Creator',
     ],
     'profile' => [
@@ -52,7 +52,7 @@ return [
         'story' => 'Background',
         'focus' => 'Areas of focus',
         'focus_items' => [
-            ['Software engineering', 'Web applications, apps and internal tools, with interfaces designed in Figma, from database design and payments to deployment, mainly with Laravel, React and Node.js.'],
+            ['Software engineering', 'Web applications, apps and internal tools, with interfaces designed in Figma, from database design and payments to deployment. The stack follows the project: React, Next.js, Node.js, Laravel, Python or Rust.'],
             ['AI integration', 'Chatbots grounded in real data, adaptive AI consultations and analytics with AI insights, added where they solve a real problem.'],
             ['Automation and data pipelines', 'Workflows in n8n and pipelines that collect, process and publish content automatically, for example from sitemaps.'],
             ['Search, answer-engine and AI visibility', 'Technical SEO and LLM discoverability: structured data, sitemaps, robots.txt, llms.txt and ai.txt.'],
@@ -71,9 +71,9 @@ return [
         'faq' => 'Frequently asked questions',
         'faq_items' => [
             ['Who is Muhammad Taufan Akbar?', 'Muhammad Taufan Akbar is a software engineer and AI enthusiast based in Bandung, West Java, Indonesia, working at Lunaray Beauty Factory. The work covers web applications and apps, AI products such as chatbots and adaptive consultations, workflow automation, online payments and hands-on machine learning.'],
-            ['What does Muhammad Taufan Akbar work on?', 'Software across web and apps, mainly with Laravel, React and Node.js; AI products such as a social-listening platform, an AI wellness analyzer and a product concept simulator; chatbots built on AI models; automation with n8n and content pipelines that read sitemaps; and online payments with Midtrans.'],
+            ['What does Muhammad Taufan Akbar work on?', 'Full-stack software for web, desktop and live events (React, Next.js, Node.js, Laravel, Rust); AI products such as a social-listening platform, an AI wellness analyzer and a product concept simulator; chatbots built on AI models; automation with n8n and content pipelines that read sitemaps; and online payments with Midtrans.'],
             ['Which projects show the AI work?', 'dbrandAInalize (AI social listening and brand intelligence), Cantik.AI Wellness Analyzer (adaptive AI consultation through n8n), the AI Product Concept Simulator, Baleide (an ebook store with an AI recommendation assistant) and Kang Wendra (an AI content pipeline). Each has a case page under Projects.'],
-            ['Which technologies are used?', 'Laravel, PHP and MySQL on the back end; React, Node.js and Express for modern applications; Tailwind CSS and Bootstrap for styling; Figma for design; Midtrans for payments; n8n for automation; and Kaggle for machine learning practice.'],
+            ['Which technologies are used?', 'React, Next.js and Vite on the front end; Node.js, Express, Laravel/PHP and MySQL on the back end; Rust (Tauri) for desktop apps; Python for machine learning; Gemini and other AI models for AI features; Docker for deployment; Tailwind CSS and Bootstrap for styling; Figma for design; Midtrans for payments; n8n for automation; and Kaggle for machine learning practice.'],
             ['Is there experience with online payments?', 'Yes. Baleide, Ray Academy, Adaptable Consulting (event tickets) and MiemieBrownie take online payments through the Midtrans payment gateway.'],
             ['Where is Muhammad Taufan Akbar based?', 'In Bandung, West Java, Indonesia, working at Lunaray Beauty Factory. Collaboration with people elsewhere happens remotely, in Indonesian or English.'],
             ['Is the code public?', 'Yes. Projects are published on GitHub (github.com/taufan759), with public repositories since 2023 and activity in 2026.'],
@@ -82,7 +82,7 @@ return [
     ],
     'projects' => [
         'title' => 'Projects — Muhammad Taufan Akbar',
-        'description' => 'Selected web development, UI/UX design and AI projects by Muhammad Taufan Akbar: e-commerce, education, government systems and more, built with Laravel and React.',
+        'description' => 'Selected web development, UI/UX design and AI projects by Muhammad Taufan Akbar: e-commerce, education, government systems and more, built with React, Next.js, Node.js, Laravel and Rust.',
         'eyebrow' => 'Projects', 'h1' => 'Projects',
         'lead' => 'A selection of web applications, interface designs and AI-assisted products, built for clients and as part of my continuous learning.',
         'all' => 'All', 'fullstack' => 'Web development', 'uiux' => 'UI/UX design', 'ai' => 'AI integration',
