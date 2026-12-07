@@ -30,7 +30,7 @@ class PostSeeder extends Seeder
                 'excerpt_id' => 'Saya mengelola dua channel video pendek tentang sejarah dan sains, dan setiap framenya dibangun di React dengan Remotion. Catatan soal alurnya, bagian yang pernah rusak, dan kenapa video lebih gampang diperbaiki kalau bentuknya kode.',
                 'published_at' => Carbon::parse('2026-12-07 08:00:00'),
                 'body' => <<<'MD'
-Since late 2026 I have been running two Indonesian short-video channels. Sebab Sejarah explains the history and science behind news people are talking about. Receh Tapi Ilmiah takes small everyday things, like why a cold drink "sweats", and explains them with science. Both publish one video a day on YouTube, TikTok and Instagram.
+Since late 2026 I have been running two Indonesian short-video channels. Sebab Sejarah explains the history and science behind news people are talking about. Receh Tapi Ilmiah takes small everyday things, like why a cold drink "sweats", and explains them with science. Both publish one video a day on YouTube, TikTok, Instagram and Facebook.
 
 I do not use a video editor for either of them. Every video is a React project rendered with Remotion, a library that turns components into frames. That choice came from habit more than strategy: I already write software all day, and I wanted the videos to behave like software too.
 
@@ -62,7 +62,7 @@ Rendering on Windows quietly filled my C: drive. Each render left more than a gi
 A video built from data can be checked like code. I can search every script for a word the voice mispronounces, rebuild a dashboard of what was published, and re-render a whole series with one fixed component. For someone who builds software for a living, that makes making videos feel familiar.
 MD,
                 'body_id' => <<<'MD'
-Sejak akhir 2026 saya mengelola dua channel video pendek berbahasa Indonesia. Sebab Sejarah menjelaskan sejarah dan sains di balik berita yang sedang ramai. Receh Tapi Ilmiah mengambil hal kecil sehari-hari, misalnya kenapa gelas es "berkeringat", lalu menjelaskannya dengan sains. Keduanya tayang satu video per hari di YouTube, TikTok, dan Instagram.
+Sejak akhir 2026 saya mengelola dua channel video pendek berbahasa Indonesia. Sebab Sejarah menjelaskan sejarah dan sains di balik berita yang sedang ramai. Receh Tapi Ilmiah mengambil hal kecil sehari-hari, misalnya kenapa gelas es "berkeringat", lalu menjelaskannya dengan sains. Keduanya tayang satu video per hari di YouTube, TikTok, Instagram, dan Facebook.
 
 Saya tidak memakai aplikasi edit video untuk keduanya. Setiap video adalah proyek React yang dirender dengan Remotion, library yang mengubah komponen menjadi frame. Pilihan ini lebih karena kebiasaan daripada strategi: sehari-hari saya menulis perangkat lunak, dan saya ingin videonya juga bisa diperlakukan seperti perangkat lunak.
 

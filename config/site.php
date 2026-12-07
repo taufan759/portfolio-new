@@ -26,11 +26,13 @@ return [
             'YouTube' => 'https://www.youtube.com/@SebabSejarah',
             'TikTok' => 'https://www.tiktok.com/@sebabsejarah',
             'Instagram' => 'https://www.instagram.com/sebabsejarah/',
+            'Facebook' => 'https://www.facebook.com/profile.php?id=61596652253780',
         ]],
         ['name' => 'Receh Tapi Ilmiah', 'links' => [
             'YouTube' => 'https://www.youtube.com/@RecehTapiIlmiah',
             'TikTok' => 'https://www.tiktok.com/@recehtapiilmiah',
             'Instagram' => 'https://www.instagram.com/recehtapiilmiah/',
+            'Facebook' => 'https://www.facebook.com/profile.php?id=61596735470040',
         ]],
     ],
     'skills' => ['Laravel', 'PHP', 'MySQL', 'JavaScript', 'React.js', 'Node.js', 'Express.js', 'AI integration', 'Chatbots', 'n8n', 'Midtrans', 'Technical SEO', 'Machine learning', 'Tailwind CSS', 'Bootstrap', 'Firebase', 'Figma', 'Git & GitHub', 'Remotion'],
