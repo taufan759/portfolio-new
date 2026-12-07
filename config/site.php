@@ -14,7 +14,7 @@ return [
     'university' => 'Universitas Bina Sarana Informatika',
     'resume' => 'https://drive.google.com/drive/folders/1bDK-e6YDXH5vUbCRGXRegsVNTZWDlOQ2?usp=sharing',
     'social' => [
-        'LinkedIn' => 'https://www.linkedin.com/in/taufanhs/',
+        'LinkedIn' => 'https://www.linkedin.com/in/taufanakbr/',
         'GitHub' => 'https://github.com/taufan759',
         'Medium' => 'https://medium.com/@taufan759',
         'Instagram' => 'https://www.instagram.com/taufanakbr_/',
