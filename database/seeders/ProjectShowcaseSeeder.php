@@ -257,7 +257,7 @@ MD,
                 'en' => 'A marketing magazine that reads like print and answers like a person.',
                 'id' => 'Majalah marketing yang terasa seperti cetak dan bisa menjawab seperti manusia.',
                 'details_en' => <<<'MD'
-JagoMarketing.ai went from a Figma design to a live portal in 34 commits: rubrics, cover stories, expert columns and an ad slot run from the admin.
+JagoMarketing.ai went from a Figma design to a live portal in one day: rubrics, cover stories, expert columns and an ad slot run from the admin.
 
 #### A glimpse
 
@@ -266,7 +266,7 @@ JagoMarketing.ai went from a Figma design to a live portal in 34 commits: rubric
 - **Built to be cited**: structured data, sitemaps and llms.txt so search engines and AI assistants can read every article.
 MD,
                 'details_id' => <<<'MD'
-JagoMarketing.ai berangkat dari desain Figma sampai jadi portal live dalam 34 commit: rubrik, cover story, kolom pakar, dan slot iklan yang diatur dari admin.
+JagoMarketing.ai berangkat dari desain Figma sampai jadi portal live dalam sehari: rubrik, cover story, kolom pakar, dan slot iklan yang diatur dari admin.
 
 #### Sekilas
 
