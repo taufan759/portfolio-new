@@ -53,7 +53,7 @@ class ProjectShowcaseSeeder extends Seeder
         return [
             [
                 'slug' => 'dbrandainalize', 'title' => 'dbrandAInalize', 'categories' => ['ai', 'fullstack'], 'kind' => 'AI Analytics Platform', 'year' => 2026,
-                'tags' => ['Laravel', 'AI Integration', 'Data Analytics', 'Chatbot'], 'url' => 'https://sentiment.raycorp.id/',
+                'tags' => ['AI Integration', 'Data Analytics', 'Chatbot', 'Laravel'], 'url' => 'https://sentiment.raycorp.id/',
                 'en' => 'What if a brand could read the internet\'s mood in real time, and then ask it questions?',
                 'id' => 'Bagaimana kalau sebuah brand bisa membaca suasana hati internet secara real-time, lalu bertanya langsung padanya?',
                 'details_en' => <<<'MD'
@@ -81,7 +81,7 @@ MD,
             ],
             [
                 'slug' => 'lunaray-beauty-factory', 'title' => 'Lunaray Beauty Factory', 'categories' => ['ai', 'fullstack'], 'kind' => 'AI-Powered Corporate Platform', 'year' => 2026,
-                'tags' => ['Laravel', 'AI Assistant', 'SEO/AEO/GEO', 'Content Automation'], 'url' => 'https://lunaray.id/',
+                'tags' => ['AI Assistant', 'SEO/AEO/GEO', 'Content Automation', 'Laravel'], 'url' => 'https://lunaray.id/',
                 'en' => 'A cosmetics factory\'s website that answers back, writes, and publishes on its own.',
                 'id' => 'Website pabrik kosmetik yang bisa menjawab, menulis, dan terbit dengan sendirinya.',
                 'details_en' => <<<'MD'
@@ -113,7 +113,7 @@ MD,
             ],
             [
                 'slug' => 'baleide', 'title' => 'Baleide', 'categories' => ['fullstack', 'ai'], 'kind' => 'E-commerce + AI', 'year' => 2026,
-                'tags' => ['Laravel', 'MySQL', 'Midtrans', 'AI Chatbot'], 'url' => 'https://baleide.my.id/',
+                'tags' => ['AI Chatbot', 'Midtrans', 'MySQL', 'Laravel'], 'url' => 'https://baleide.my.id/',
                 'en' => 'A bookstore that talks back. Browse, ask, and let the right book find you.',
                 'id' => 'Toko buku yang bisa diajak ngobrol. Jelajahi, bertanya, dan biarkan buku yang tepat menemukanmu.',
                 'details_en' => <<<'MD'
@@ -141,7 +141,7 @@ MD,
             ],
             [
                 'slug' => 'raystore', 'title' => 'RayStore', 'categories' => ['fullstack', 'ai'], 'kind' => 'Multi-Role E-commerce', 'year' => 2026,
-                'tags' => ['Laravel', 'Midtrans', 'Multi-Role', 'AI Shopping Assistant'], 'url' => 'https://store.raylife.id/store',
+                'tags' => ['Multi-Role', 'AI Shopping Assistant', 'Midtrans', 'Laravel'], 'url' => 'https://store.raylife.id/store',
                 'en' => 'Not just a shop. Customers, affiliates, distributors and dropshippers each walk in through a different door.',
                 'id' => 'Bukan sekadar toko. Pelanggan, affiliate, distributor, dan dropshipper masuk lewat pintu yang berbeda.',
                 'details_en' => <<<'MD'
@@ -227,7 +227,7 @@ MD,
             ],
             [
                 'slug' => 'ray-academy', 'title' => 'Ray Academy', 'categories' => ['fullstack'], 'kind' => 'Learning Platform', 'year' => 2026,
-                'tags' => ['Laravel', 'Midtrans', 'AI Grading', 'Chatbot', 'LMS'], 'url' => 'https://rayacademy.id/',
+                'tags' => ['LMS', 'AI Grading', 'Midtrans', 'Chatbot', 'Laravel'], 'url' => 'https://rayacademy.id/',
                 'en' => 'A place to learn, a place to teach, and everything in between handled quietly behind the scenes.',
                 'id' => 'Tempat untuk belajar, tempat untuk mengajar, dan semua yang di antaranya diurus diam-diam di belakang layar.',
                 'details_en' => <<<'MD'
@@ -253,7 +253,7 @@ MD,
             ],
             [
                 'slug' => 'jagomarketing-ai', 'title' => 'JagoMarketing.ai', 'categories' => ['fullstack', 'ai'], 'kind' => 'News Portal + AI', 'year' => 2026,
-                'tags' => ['Laravel', 'Figma to Code', 'AI Chatbot', 'SEO / GEO'], 'url' => 'https://jagomarketing.ai/',
+                'tags' => ['Figma to Code', 'AI Chatbot', 'SEO / GEO', 'Laravel'], 'url' => 'https://jagomarketing.ai/',
                 'en' => 'A marketing magazine that reads like print and answers like a person.',
                 'id' => 'Majalah marketing yang terasa seperti cetak dan bisa menjawab seperti manusia.',
                 'details_en' => <<<'MD'
@@ -277,7 +277,7 @@ MD,
             ],
             [
                 'slug' => 'kosmetik-ai', 'title' => 'Kosmetik AI', 'categories' => ['fullstack', 'ai'], 'kind' => 'Beauty Magazine + Knowledge Base', 'year' => 2026,
-                'tags' => ['Laravel', 'AI Chatbot', 'SEO / GEO', 'Content Network'], 'url' => 'https://kosmetik.ai/',
+                'tags' => ['AI Chatbot', 'SEO / GEO', 'Content Network', 'Laravel'], 'url' => 'https://kosmetik.ai/',
                 'en' => 'A beauty magazine with its own encyclopedia, part of a small network of sites built for AI search.',
                 'id' => 'Majalah kecantikan dengan ensiklopedianya sendiri, bagian dari jaringan situs yang dibangun untuk pencarian AI.',
                 'details_en' => <<<'MD'
@@ -301,7 +301,7 @@ MD,
             ],
             [
                 'slug' => 'adaptable-consulting', 'title' => 'Adaptable Consulting', 'categories' => ['fullstack'], 'kind' => 'Company Profile + Event Tickets', 'year' => 2024,
-                'tags' => ['Laravel', 'Midtrans', 'MySQL', 'Event Ticketing'], 'url' => 'https://adaptableconsulting.id/',
+                'tags' => ['Event Ticketing', 'Midtrans', 'MySQL', 'Laravel'], 'url' => 'https://adaptableconsulting.id/',
                 'en' => 'A company profile that quietly sells out events.',
                 'id' => 'Company profile yang diam-diam membuat tiket event ludes.',
                 'details_en' => <<<'MD'
@@ -325,7 +325,7 @@ MD,
             ],
             [
                 'slug' => 'miemiebrownie', 'title' => 'MiemieBrownie', 'categories' => ['fullstack'], 'kind' => 'E-commerce', 'year' => 2024,
-                'tags' => ['Laravel', 'MySQL', 'Midtrans', 'E-commerce'], 'url' => 'https://miemiebrownie.com/',
+                'tags' => ['E-commerce', 'Midtrans', 'MySQL', 'Laravel'], 'url' => 'https://miemiebrownie.com/',
                 'en' => 'You will want brownies by the time you reach checkout.',
                 'id' => 'Sampai di halaman checkout, kamu pasti sudah kepingin brownies.',
                 'details_en' => <<<'MD'
@@ -517,7 +517,7 @@ MD,
             ],
             [
                 'slug' => 'ptsp-sulsel', 'title' => 'PTSP Sulsel', 'categories' => ['fullstack'], 'kind' => 'Government Service Website', 'year' => 2025,
-                'tags' => ['Laravel', 'Public Service', 'Responsive'],
+                'tags' => ['Public Service', 'Responsive', 'Laravel'],
                 'en' => 'Public services, brought a little closer to the people they serve.',
                 'id' => 'Layanan publik, dibuat sedikit lebih dekat dengan warga yang dilayani.',
                 'details_en' => <<<'MD'
@@ -529,7 +529,7 @@ MD,
             ],
             [
                 'slug' => 'miton', 'title' => 'Miton', 'categories' => ['fullstack'], 'kind' => 'Government Dashboard', 'year' => 2026,
-                'tags' => ['Laravel', 'Dashboard', 'Data Monitoring'],
+                'tags' => ['Dashboard', 'Data Monitoring', 'Laravel'],
                 'en' => 'Budget and performance numbers for an entire regency, finally in one clear view.',
                 'id' => 'Angka anggaran dan kinerja satu kabupaten, akhirnya dalam satu tampilan yang jelas.',
                 'details_en' => <<<'MD'
