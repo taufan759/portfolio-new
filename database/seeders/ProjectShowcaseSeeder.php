@@ -41,6 +41,8 @@ class ProjectShowcaseSeeder extends Seeder
         foreach (['sd-lumingser-01', 'senada', 'sea-catering', 'bipemas', 'greensaver'] as $slug) {
             Project::where('slug', $slug)->update(['sort' => $next++, 'is_featured' => false]);
         }
+        // Still a demo, so it stays out of the public list.
+        Project::where('slug', 'jagomarketing-ai')->update(['is_published' => false, 'is_featured' => false]);
         Project::whereIn('slug', ['senada', 'sea-catering'])->update(['year' => 2025]);
         Project::whereIn('slug', ['bipemas', 'greensaver'])->update(['categories' => json_encode(['uiux'])]);
         Project::whereIn('slug', ['sd-lumingser-01', 'sea-catering'])->update(['categories' => json_encode(['fullstack'])]);
@@ -51,6 +53,112 @@ class ProjectShowcaseSeeder extends Seeder
     private function projects(): array
     {
         return [
+            [
+                'slug' => 'lunaray-beauty-factory', 'title' => 'Lunaray Beauty Factory', 'categories' => ['ai', 'fullstack'], 'kind' => 'Corporate Platform + AI Search', 'year' => 2026,
+                'tags' => ['AI Search (GEO)', 'Structured Data', 'AI Assistant', 'Laravel'], 'url' => 'https://lunaray.id/',
+                'en' => 'A cosmetics factory\'s website, prepared for Google and for the crawlers behind ChatGPT, Claude and Perplexity.',
+                'id' => 'Website pabrik kosmetik yang disiapkan untuk Google dan untuk crawler di balik ChatGPT, Claude, dan Perplexity.',
+                'details_en' => <<<'MD'
+People now ask an AI assistant which cosmetics manufacturer to use, and the assistant answers from pages it can read. I have worked on lunaray.id since July 2026 so that those pages are open to it, clear and quotable.
+
+#### What I built
+
+- robots.txt rules that name the AI crawlers one by one: GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended and others.
+- llms.txt and llms-full.txt, generated from the site's own content.
+- One connected JSON-LD graph for the company, its services, articles and FAQs.
+- Sitemaps, IndexNow pings and landing pages for local search in Bandung.
+- Images converted to WebP, which cut their total weight by about 91%.
+- AILUNA, the assistant that answers visitors' questions about Lunaray, and the admin portal behind the site.
+
+#### Check it yourself
+
+Open [robots.txt](https://lunaray.id/robots.txt) and [llms.txt](https://lunaray.id/llms.txt), or run `npx github:taufan759/ai-crawler-check lunaray.id`.
+
+I wrote most of the current code, working with the Lunaray IT team.
+MD,
+                'details_id' => <<<'MD'
+Orang sekarang bertanya ke asisten AI soal pabrik kosmetik mana yang cocok, dan asisten itu menjawab dari halaman yang bisa dibacanya. Sejak Juli 2026 saya mengerjakan lunaray.id supaya halamannya terbuka, jelas, dan mudah dikutip.
+
+#### Yang saya kerjakan
+
+- Aturan robots.txt yang menyebut crawler AI satu per satu: GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, dan lainnya.
+- llms.txt dan llms-full.txt yang dibuat dari isi situsnya sendiri.
+- Satu graf JSON-LD yang menghubungkan data perusahaan, layanan, artikel, dan FAQ.
+- Sitemap, ping IndexNow, dan halaman untuk pencarian lokal di Bandung.
+- Gambar diubah ke WebP, sehingga total ukurannya turun sekitar 91%.
+- AILUNA, asisten yang menjawab pertanyaan pengunjung tentang Lunaray, beserta portal admin di balik situsnya.
+
+#### Cek sendiri
+
+Buka [robots.txt](https://lunaray.id/robots.txt) dan [llms.txt](https://lunaray.id/llms.txt), atau jalankan `npx github:taufan759/ai-crawler-check lunaray.id`.
+
+Sebagian besar kode yang sekarang saya tulis sendiri, bersama tim IT Lunaray.
+MD,
+            ],
+            [
+                'slug' => 'ai-crawler-check', 'title' => 'ai-crawler-check', 'categories' => ['ai', 'fullstack'], 'kind' => 'Open Source Command-Line Tool', 'year' => 2026,
+                'tags' => ['AI Crawlers', 'Open Source', 'Node.js'], 'url' => 'https://github.com/taufan759/ai-crawler-check',
+                'en' => 'One command shows which AI crawlers a website lets in.',
+                'id' => 'Satu perintah untuk melihat crawler AI mana saja yang diizinkan masuk ke sebuah situs.',
+                'details_en' => <<<'MD'
+Many sites block AI crawlers without their owners knowing. This tool reads a site's robots.txt and reports, bot by bot, who may enter: OpenAI, Anthropic, Perplexity, Google, Apple, Meta, Amazon and others. It also says whether the site has an llms.txt.
+
+#### Try it
+
+`npx github:taufan759/ai-crawler-check yoursite.com`
+
+It follows RFC 9309, the robots.txt standard, and has no dependencies.
+
+#### Related open source work
+
+My fix to [spatie/robots-txt](https://github.com/spatie/robots-txt/pull/99), a PHP library that reads the same kind of rules, was merged in December 2026.
+MD,
+                'details_id' => <<<'MD'
+Banyak situs memblokir crawler AI tanpa disadari pemiliknya. Alat ini membaca robots.txt sebuah situs lalu melaporkan satu per satu siapa yang boleh masuk: OpenAI, Anthropic, Perplexity, Google, Apple, Meta, Amazon, dan lainnya. Alat ini juga memberi tahu apakah situs itu punya llms.txt.
+
+#### Coba sendiri
+
+`npx github:taufan759/ai-crawler-check situsmu.com`
+
+Alat ini mengikuti RFC 9309, standar robots.txt, dan tidak memakai dependensi apa pun.
+
+#### Kontribusi open source terkait
+
+Perbaikan saya di [spatie/robots-txt](https://github.com/spatie/robots-txt/pull/99), library PHP yang membaca aturan serupa, digabungkan pada Desember 2026.
+MD,
+            ],
+            [
+                'slug' => 'skin-analyzer', 'title' => 'Cantik.AI Skin Analyzer', 'categories' => ['ai', 'fullstack'], 'kind' => 'AI Skin Analysis', 'year' => 2026,
+                'tags' => ['AI Skin Scan', 'Partner Kiosks', 'Team Project'], 'url' => 'https://skinanalyzer.cantik.ai/',
+                'en' => 'Scan your face from three angles and get a reading of your skin. Used for hundreds of scans so far.',
+                'id' => 'Pindai wajah dari tiga sudut, lalu baca kondisi kulitmu. Sudah dipakai untuk ratusan pemindaian.',
+                'details_en' => <<<'MD'
+A visitor stands in front of the camera, the app takes three angles of the face, and a skin reading comes back with product suggestions. It runs in the browser and on kiosks at partner locations.
+
+#### What it does
+
+- Reads ten skin conditions from a three-angle face scan.
+- Suggests products that match the result.
+- Sends the result to the visitor's WhatsApp.
+
+Built by the Lunaray IT team, and I contributed to it. In December 2026 our team, Skinovate, brought the idea to DEEPX Unpad Hackathon 2026 as LABCOS.AI.
+
+The result is general skin information and does not replace a doctor's examination.
+MD,
+                'details_id' => <<<'MD'
+Pengunjung berdiri di depan kamera, aplikasi mengambil wajah dari tiga sudut, lalu hasil pembacaan kulit muncul beserta saran produk. Aplikasi ini berjalan di browser dan di kiosk milik mitra.
+
+#### Yang bisa dilakukan
+
+- Membaca sepuluh kondisi kulit dari pemindaian wajah tiga sudut.
+- Menyarankan produk yang sesuai dengan hasilnya.
+- Mengirim hasil ke WhatsApp pengunjung.
+
+Dibangun tim IT Lunaray, dan saya ikut berkontribusi. Desember 2026, tim kami, Skinovate, membawa gagasan ini ke DEEPX Unpad Hackathon 2026 dengan nama LABCOS.AI.
+
+Hasilnya berupa informasi umum tentang kulit dan tidak menggantikan pemeriksaan dokter.
+MD,
+            ],
             [
                 'slug' => 'dbrandainalize', 'title' => 'dbrandAInalize', 'categories' => ['ai', 'fullstack'], 'kind' => 'AI Analytics Platform', 'year' => 2026,
                 'tags' => ['AI Integration', 'Data Analytics', 'Chatbot', 'Laravel'], 'url' => 'https://sentiment.raycorp.id/',
@@ -80,66 +188,6 @@ Dibangun dengan Laravel dan integrasi AI. Sisanya lebih menarik dilihat langsung
 MD,
             ],
             [
-                'slug' => 'lunaray-beauty-factory', 'title' => 'Lunaray Beauty Factory', 'categories' => ['ai', 'fullstack'], 'kind' => 'AI-Powered Corporate Platform', 'year' => 2026,
-                'tags' => ['AI Assistant', 'SEO/AEO/GEO', 'Content Automation', 'Laravel'], 'url' => 'https://lunaray.id/',
-                'en' => 'A cosmetics factory\'s website that answers back, writes, and publishes on its own.',
-                'id' => 'Website pabrik kosmetik yang bisa menjawab, menulis, dan terbit dengan sendirinya.',
-                'details_en' => <<<'MD'
-More than a company profile: a digital home where service information, an education hub and AI live together, so a visitor can explore, ask and get connected to the team.
-
-#### A glimpse
-
-- **AILUNA**, an assistant that knows Lunaray and points visitors the right way.
-- **An AI ecosystem** tying the Product Concept Simulator, Skin Analyzer, AI Wellness and Cantik.ai into one journey.
-- **Beautyversity**, an education hub fed by an editorial content pipeline.
-- **Found by people and machines**, with SEO, AEO and GEO built in.
-- **A custom admin portal** to run it all.
-
-Laravel, MySQL and several AI providers working behind the scenes.
-MD,
-                'details_id' => <<<'MD'
-Lebih dari sekadar company profile: rumah digital tempat informasi layanan, pusat edukasi, dan AI hidup berdampingan, sehingga pengunjung bisa menjelajah, bertanya, dan terhubung dengan tim.
-
-#### Sekilas
-
-- **AILUNA**, asisten yang mengenal Lunaray dan mengarahkan pengunjung ke tempat yang tepat.
-- **Ekosistem AI** yang menyatukan Product Concept Simulator, Skin Analyzer, AI Wellness, dan Cantik.ai dalam satu perjalanan.
-- **Beautyversity**, pusat edukasi yang disuplai pipeline konten editorial.
-- **Mudah ditemukan manusia dan mesin**, dengan SEO, AEO, dan GEO bawaan.
-- **Portal admin kustom** untuk mengelola semuanya.
-
-Laravel, MySQL, dan beberapa penyedia AI yang bekerja di balik layar.
-MD,
-            ],
-            [
-                'slug' => 'baleide', 'title' => 'Baleide', 'categories' => ['fullstack', 'ai'], 'kind' => 'E-commerce + AI', 'year' => 2026,
-                'tags' => ['AI Chatbot', 'Midtrans', 'MySQL', 'Laravel'], 'url' => 'https://baleide.my.id/',
-                'en' => 'A bookstore that talks back. Browse, ask, and let the right book find you.',
-                'id' => 'Toko buku yang bisa diajak ngobrol. Jelajahi, bertanya, dan biarkan buku yang tepat menemukanmu.',
-                'details_en' => <<<'MD'
-Baleide is where reading meets conversation. Digital books, a smooth purchase and an assistant that understands what you are in the mood for.
-
-#### A glimpse
-
-- **Ebooks** ready to read the moment they are yours.
-- **A chatbot** that recommends instead of just searching.
-- **Secure checkout** through Midtrans.
-
-Laravel, MySQL and a little AI magic.
-MD,
-                'details_id' => <<<'MD'
-Baleide adalah tempat membaca bertemu percakapan. Buku digital, pembelian yang mulus, dan asisten yang paham kamu sedang ingin membaca apa.
-
-#### Sekilas
-
-- **Ebook** yang siap dibaca begitu menjadi milikmu.
-- **Chatbot** yang merekomendasikan, bukan sekadar mencari.
-- **Checkout aman** lewat Midtrans.
-
-Laravel, MySQL, dan sedikit sihir AI.
-MD,
-            ],
-            [
                 'slug' => 'raystore', 'title' => 'RayStore', 'categories' => ['fullstack', 'ai'], 'kind' => 'Multi-Role E-commerce', 'year' => 2026,
                 'tags' => ['Multi-Role', 'AI Shopping Assistant', 'Midtrans', 'Laravel'], 'url' => 'https://store.raylife.id/store',
                 'en' => 'Not just a shop. Customers, affiliates, distributors and dropshippers each walk in through a different door.',
@@ -163,6 +211,66 @@ Toko kecantikan dan wellness tempat setiap peran mendapat pengalaman yang diranc
 - **Checkout Midtrans** dan ongkos kirim yang dihitung otomatis.
 - **Asisten belanja AI** yang membantu menemukan produk yang cocok.
 - **Terhubung ke operasional perusahaan** agar pesanan tetap sederhana.
+MD,
+            ],
+            [
+                'slug' => 'ray-academy', 'title' => 'Ray Academy', 'categories' => ['fullstack'], 'kind' => 'Learning Platform', 'year' => 2026,
+                'tags' => ['LMS', 'Online Exams', 'AI Grading', 'Midtrans', 'Laravel'], 'url' => 'https://rayacademy.id/',
+                'en' => 'A learning platform that also runs selection tests for interns and staff.',
+                'id' => 'Platform belajar yang juga dipakai untuk tes seleksi peserta magang dan karyawan.',
+                'details_en' => <<<'MD'
+Think of a university's e-learning site, opened to companies too. People take courses here, and partner companies use it to test MagangHub internship applicants and their own staff.
+
+#### A glimpse
+
+- **Timed exams**, with questions imported from Excel, Word or PDF and essays graded with AI help.
+- **Courses grouped by school**, with a test for each chapter.
+- **Payments** through Midtrans, plus vouchers and QR-ticketed events.
+- **RAYA**, a chatbot that answers from the course material.
+- **Roles** for experts, mentors and event staff, each with their own dashboard.
+
+I am its main developer, working with teammates who built the first version and the internship registration.
+MD,
+                'details_id' => <<<'MD'
+Bayangkan e-learning kampus yang juga dibuka untuk perusahaan. Orang mengikuti kelas di sini, dan perusahaan mitra memakainya untuk menguji pelamar magang MagangHub serta karyawannya sendiri.
+
+#### Sekilas
+
+- **Ujian berbatas waktu**, dengan soal yang bisa diimpor dari Excel, Word, atau PDF dan esai yang dinilai dengan bantuan AI.
+- **Kelas dikelompokkan per sekolah**, dengan tes di setiap bab.
+- **Pembayaran** lewat Midtrans, plus voucher dan event bertiket QR.
+- **RAYA**, chatbot yang menjawab dari materi kelas.
+- **Peran** pakar, mentor, dan petugas event, masing-masing dengan dashboard sendiri.
+
+Saya pengembang utamanya, bersama rekan tim yang membuat versi pertama dan pendaftaran magangnya.
+MD,
+            ],
+            [
+                'slug' => 'ai-product-concept-simulator', 'title' => 'AI Product Concept Simulator', 'categories' => ['ai', 'fullstack'], 'kind' => 'AI Application', 'year' => 2026,
+                'tags' => ['AI Integration', 'Multi-step Workflow', 'Reporting', 'Pricing Simulation'], 'url' => 'https://product-concept.lunaray.id/simulator',
+                'en' => 'Describe an idea for a product. Watch it become a concept, a price and a report.',
+                'id' => 'Ceritakan ide produkmu. Lihat ia berubah menjadi konsep, harga, dan laporan.',
+                'details_en' => <<<'MD'
+From a rough idea to something you can present, in a few guided steps. The simulator explores what a product could be before anyone spends on making it.
+
+#### A glimpse
+
+- **Guided steps** that sharpen the idea as you go.
+- **Pricing simulation** to test how it could land.
+- **A ready report** at the end.
+
+Built by the Lunaray IT team for its product teams. I contributed to it and present it to customers.
+MD,
+                'details_id' => <<<'MD'
+Dari ide mentah menjadi sesuatu yang siap dipresentasikan, hanya lewat beberapa langkah terarah. Simulator ini menjajaki seperti apa sebuah produk bisa jadi sebelum ada biaya produksi.
+
+#### Sekilas
+
+- **Langkah terarah** yang mempertajam ide.
+- **Simulasi harga** untuk menguji penerimaannya.
+- **Laporan siap pakai** di akhir.
+
+Dibangun tim IT Lunaray untuk tim produknya. Saya ikut berkontribusi dan memperkenalkannya kepada pelanggan.
 MD,
             ],
             [
@@ -198,153 +306,23 @@ Coba sendiri untuk tahu apa katanya tentang kamu.
 MD,
             ],
             [
-                'slug' => 'ai-product-concept-simulator', 'title' => 'AI Product Concept Simulator', 'categories' => ['ai', 'fullstack'], 'kind' => 'AI Application', 'year' => 2026,
-                'tags' => ['AI Integration', 'Multi-step Workflow', 'Reporting', 'Pricing Simulation'], 'url' => 'https://product-concept.lunaray.id/simulator',
-                'en' => 'Describe an idea for a product. Watch it become a concept, a price and a report.',
-                'id' => 'Ceritakan ide produkmu. Lihat ia berubah menjadi konsep, harga, dan laporan.',
+                'slug' => 'apt-cahya', 'title' => 'apt. Cahya', 'categories' => ['fullstack', 'ai'], 'kind' => 'Personal Website + AI Assistant', 'year' => 2026,
+                'tags' => ['AI Assistant', 'AI Search (GEO)', 'Laravel'], 'url' => 'https://aptcahya.com/',
+                'en' => 'A cosmetic scientist\'s 25 years of work, with an assistant that answers questions about it.',
+                'id' => 'Perjalanan 25 tahun seorang cosmetic scientist, lengkap dengan asisten yang menjawab pertanyaan tentangnya.',
                 'details_en' => <<<'MD'
-From a rough idea to something you can present, in a few guided steps. The simulator explores what a product could be before anyone spends on making it.
+The official site of apt. Cahya Khairani Kusumawulan, a pharmacist and cosmetic formulator. Her story is told in chapters, next to her research, books and notes on formulation.
 
-#### A glimpse
-
-- **Guided steps** that sharpen the idea as you go.
-- **Pricing simulation** to test how it could land.
-- **A ready report** at the end.
-
-Built by the Lunaray IT team for its product teams. I contributed to it and present it to customers.
+- AIRA, an assistant that answers visitors' questions.
+- Person and article data that tell search engines and AI assistants who the author is.
+- An admin panel for chapters, articles and research.
 MD,
                 'details_id' => <<<'MD'
-Dari ide mentah menjadi sesuatu yang siap dipresentasikan, hanya lewat beberapa langkah terarah. Simulator ini menjajaki seperti apa sebuah produk bisa jadi sebelum ada biaya produksi.
+Situs resmi apt. Cahya Khairani Kusumawulan, apoteker dan formulator kosmetik. Kisahnya disusun per bab, berdampingan dengan riset, buku, dan catatan formulasinya.
 
-#### Sekilas
-
-- **Langkah terarah** yang mempertajam ide.
-- **Simulasi harga** untuk menguji penerimaannya.
-- **Laporan siap pakai** di akhir.
-
-Dibangun tim IT Lunaray untuk tim produknya. Saya ikut berkontribusi dan memperkenalkannya kepada pelanggan.
-MD,
-            ],
-            [
-                'slug' => 'ray-academy', 'title' => 'Ray Academy', 'categories' => ['fullstack'], 'kind' => 'Learning Platform', 'year' => 2026,
-                'tags' => ['LMS', 'AI Grading', 'Midtrans', 'Chatbot', 'Laravel'], 'url' => 'https://rayacademy.id/',
-                'en' => 'A place to learn, a place to teach, and everything in between handled quietly behind the scenes.',
-                'id' => 'Tempat untuk belajar, tempat untuk mengajar, dan semua yang di antaranya diurus diam-diam di belakang layar.',
-                'details_en' => <<<'MD'
-Ray Academy is a learning platform with a calm face and a busy engine: courses, payments and an admin side that keeps it all running.
-
-#### A glimpse
-
-- **Courses grouped by school**, with tests per chapter and essays graded with AI help.
-- **Payments** through Midtrans, plus vouchers and QR-ticketed events.
-- **RAYA**, a chatbot that answers from the course material.
-- **Roles** for experts, mentors and event staff, each with their own dashboard.
-MD,
-                'details_id' => <<<'MD'
-Ray Academy adalah platform belajar dengan wajah yang tenang dan mesin yang sibuk: kursus, pembayaran, dan sisi admin yang menjaga semuanya berjalan.
-
-#### Sekilas
-
-- **Kelas dikelompokkan per sekolah**, dengan tes per bab dan esai yang dinilai dengan bantuan AI.
-- **Pembayaran** lewat Midtrans, plus voucher dan event bertiket QR.
-- **RAYA**, chatbot yang menjawab dari materi kelas.
-- **Peran** pakar, mentor, dan petugas event, masing-masing dengan dashboard sendiri.
-MD,
-            ],
-            [
-                'slug' => 'jagomarketing-ai', 'title' => 'JagoMarketing.ai', 'categories' => ['fullstack', 'ai'], 'kind' => 'News Portal + AI', 'year' => 2026,
-                'tags' => ['Figma to Code', 'AI Chatbot', 'SEO / GEO', 'Laravel'], 'url' => 'https://jagomarketing.ai/',
-                'en' => 'A marketing magazine that reads like print and answers like a person.',
-                'id' => 'Majalah marketing yang terasa seperti cetak dan bisa menjawab seperti manusia.',
-                'details_en' => <<<'MD'
-JagoMarketing.ai went from a Figma design to a live portal in one day: rubrics, cover stories, expert columns and an ad slot run from the admin.
-
-#### A glimpse
-
-- **Ask JagoMarketing AI**, a chatbot that answers from the newsroom's own articles.
-- **Reader accounts** with comments.
-- **Built to be cited**: structured data, sitemaps and llms.txt so search engines and AI assistants can read every article.
-MD,
-                'details_id' => <<<'MD'
-JagoMarketing.ai berangkat dari desain Figma sampai jadi portal live dalam sehari: rubrik, cover story, kolom pakar, dan slot iklan yang diatur dari admin.
-
-#### Sekilas
-
-- **Ask JagoMarketing AI**, chatbot yang menjawab dari artikel redaksi sendiri.
-- **Akun pembaca** dengan komentar.
-- **Dibuat untuk dikutip**: data terstruktur, sitemap, dan llms.txt supaya mesin pencari dan asisten AI bisa membaca setiap artikel.
-MD,
-            ],
-            [
-                'slug' => 'kosmetik-ai', 'title' => 'Kosmetik AI', 'categories' => ['fullstack', 'ai'], 'kind' => 'Beauty Magazine + Knowledge Base', 'year' => 2026,
-                'tags' => ['AI Chatbot', 'SEO / GEO', 'Content Network', 'Laravel'], 'url' => 'https://kosmetik.ai/',
-                'en' => 'A beauty magazine with its own encyclopedia, part of a small network of sites built for AI search.',
-                'id' => 'Majalah kecantikan dengan ensiklopedianya sendiri, bagian dari jaringan situs yang dibangun untuk pencarian AI.',
-                'details_en' => <<<'MD'
-Kosmetik AI covers beauty news in Indonesia and keeps WikiBeauty, a knowledge base on ingredients and products. It shares its engine with sister sites such as halalbeauty.id and jagobranding.id.
-
-#### A glimpse
-
-- **WikiBeauty** entries that answer one question each.
-- **Ask Kosmetik AI**, a chatbot grounded in the newsroom's articles.
-- **Readable by AI assistants**: JSON-LD, llms.txt and IndexNow on every site in the network.
-MD,
-                'details_id' => <<<'MD'
-Kosmetik AI meliput berita kecantikan di Indonesia dan punya WikiBeauty, basis pengetahuan soal kandungan dan produk. Mesinnya dipakai juga oleh situs saudara seperti halalbeauty.id dan jagobranding.id.
-
-#### Sekilas
-
-- **WikiBeauty** yang tiap entrinya menjawab satu pertanyaan.
-- **Ask Kosmetik AI**, chatbot yang menjawab dari artikel redaksi.
-- **Terbaca asisten AI**: JSON-LD, llms.txt, dan IndexNow di setiap situs jaringan.
-MD,
-            ],
-            [
-                'slug' => 'adaptable-consulting', 'title' => 'Adaptable Consulting', 'categories' => ['fullstack'], 'kind' => 'Company Profile + Event Tickets', 'year' => 2024,
-                'tags' => ['Event Ticketing', 'Midtrans', 'MySQL', 'Laravel'], 'url' => 'https://adaptableconsulting.id/',
-                'en' => 'A company profile that quietly sells out events.',
-                'id' => 'Company profile yang diam-diam membuat tiket event ludes.',
-                'details_en' => <<<'MD'
-A consultancy\'s story on the surface, a ticketing engine underneath. Visitors read, get interested and walk out with a ticket.
-
-#### A glimpse
-
-- **A clean company profile.**
-- **Event ticketing** with Midtrans payments.
-- **Merchant setup** handled end to end.
-MD,
-                'details_id' => <<<'MD'
-Di permukaan, kisah sebuah konsultan. Di bawahnya, mesin tiket. Pengunjung membaca, tertarik, lalu pulang membawa tiket.
-
-#### Sekilas
-
-- **Company profile** yang rapi.
-- **Tiket event** dengan pembayaran Midtrans.
-- **Setup merchant** diurus dari awal sampai akhir.
-MD,
-            ],
-            [
-                'slug' => 'miemiebrownie', 'title' => 'MiemieBrownie', 'categories' => ['fullstack'], 'kind' => 'E-commerce', 'year' => 2024,
-                'tags' => ['E-commerce', 'Midtrans', 'MySQL', 'Laravel'], 'url' => 'https://miemiebrownie.com/',
-                'en' => 'You will want brownies by the time you reach checkout.',
-                'id' => 'Sampai di halaman checkout, kamu pasti sudah kepingin brownies.',
-                'details_en' => <<<'MD'
-An online bakery built so the products do the persuading. Brownies, hampers and a checkout that feels as smooth as the batter.
-
-#### A glimpse
-
-- **Catalogue and hampers** worth scrolling.
-- **Secure checkout** with Midtrans.
-- **Looks right** on every screen.
-MD,
-                'details_id' => <<<'MD'
-Toko roti online yang membiarkan produknya yang membujuk. Brownies, hampers, dan checkout semulus adonannya.
-
-#### Sekilas
-
-- **Katalog dan hampers** yang enak di-scroll.
-- **Checkout aman** dengan Midtrans.
-- **Tampil pas** di semua layar.
+- AIRA, asisten yang menjawab pertanyaan pengunjung.
+- Data penulis dan artikel yang memberi tahu mesin pencari dan asisten AI siapa penulisnya.
+- Panel admin untuk bab, artikel, dan riset.
 MD,
             ],
             [
@@ -372,27 +350,91 @@ Kang Wendra memadukan website personal brand dengan pipeline konten otomatis. Id
 MD,
             ],
             [
-                'slug' => 'raylife', 'title' => 'Raylife', 'categories' => ['fullstack', 'ai'], 'kind' => 'Discovery Platform', 'year' => 2026,
-                'tags' => ['Frontend', 'AI Tools', 'Platform Integration', 'Responsive'], 'url' => 'https://raylife.id/',
-                'en' => 'One doorway to a whole world of wellness tools.',
-                'id' => 'Satu pintu menuju dunia alat wellness.',
+                'slug' => 'kosmetik-ai', 'title' => 'Kosmetik AI', 'categories' => ['fullstack', 'ai'], 'kind' => 'Beauty Magazine + Knowledge Base', 'year' => 2026,
+                'tags' => ['AI Chatbot', 'SEO / GEO', 'Content Network', 'Laravel'], 'url' => 'https://kosmetik.ai/',
+                'en' => 'A beauty magazine with its own encyclopedia, part of a small network of sites built for AI search.',
+                'id' => 'Majalah kecantikan dengan ensiklopedianya sendiri, bagian dari jaringan situs yang dibangun untuk pencarian AI.',
                 'details_en' => <<<'MD'
-Raylife gathers wellness experiences, some of them AI-powered, behind a single, welcoming entrance.
+Kosmetik AI covers beauty news in Indonesia and keeps WikiBeauty, a knowledge base on ingredients and products. It shares its engine with sister sites such as halalbeauty.id and jagobranding.id.
 
 #### A glimpse
 
-- **Discovery** that feels effortless.
-- **AI tools** a tap away.
-- **Responsive** from the smallest phone up.
+- **WikiBeauty** entries that answer one question each.
+- **Ask Kosmetik AI**, a chatbot grounded in the newsroom's articles.
+- **Readable by AI assistants**: JSON-LD, llms.txt and IndexNow on every site in the network.
 MD,
                 'details_id' => <<<'MD'
-Raylife menghimpun pengalaman wellness, sebagian berbasis AI, di balik satu pintu masuk yang ramah.
+Kosmetik AI meliput berita kecantikan di Indonesia dan punya WikiBeauty, basis pengetahuan soal kandungan dan produk. Mesinnya dipakai juga oleh situs saudara seperti halalbeauty.id dan jagobranding.id.
 
 #### Sekilas
 
-- **Penemuan** yang terasa mudah.
-- **Alat AI** hanya satu ketukan.
-- **Responsif** dari ponsel terkecil.
+- **WikiBeauty** yang tiap entrinya menjawab satu pertanyaan.
+- **Ask Kosmetik AI**, chatbot yang menjawab dari artikel redaksi.
+- **Terbaca asisten AI**: JSON-LD, llms.txt, dan IndexNow di setiap situs jaringan.
+MD,
+            ],
+            [
+                'slug' => 'dian-indah-abadi', 'title' => 'Dian Indah Abadi', 'categories' => ['fullstack', 'ai'], 'kind' => 'Corporate Website + SEO', 'year' => 2026,
+                'tags' => ['AI-assisted Development', 'Technical SEO', 'llms.txt', 'Responsive'], 'url' => 'https://www.dianindahabadi.com',
+                'en' => 'A corporate website made to be found, by people and by AI.',
+                'id' => 'Website korporat yang dibuat agar ditemukan, oleh manusia maupun AI.',
+                'details_en' => <<<'MD'
+A company presence built with search in mind, including the new generation of AI search.
+
+#### A glimpse
+
+- **Technical SEO** done properly.
+- **Ready for AI answers**, with llms.txt.
+- **Fast and responsive.**
+MD,
+                'details_id' => <<<'MD'
+Kehadiran perusahaan yang dibangun dengan mata pada pencarian, termasuk generasi baru pencarian AI.
+
+#### Sekilas
+
+- **SEO teknis** yang dikerjakan benar.
+- **Siap dijawab AI**, lengkap dengan llms.txt.
+- **Cepat dan responsif.**
+MD,
+            ],
+            [
+                'slug' => 'waspada', 'title' => 'Waspada', 'categories' => ['ai', 'fullstack'], 'kind' => 'AI Phone Hotline', 'year' => 2026,
+                'tags' => ['Voice AI', 'Live CCTV', 'Node.js'], 'url' => 'https://waspada-voice.vercel.app/',
+                'en' => 'Call in a flood. The agent checks the nearest traffic camera while you are still on the line.',
+                'id' => 'Telepon untuk melaporkan banjir. Agennya mengecek CCTV terdekat selagi kamu masih bicara.',
+                'details_en' => <<<'MD'
+A phone hotline for floods, traffic jams and damaged roads in Indonesia, built for the Twilio Voice AI Hackathon. Callers speak English or Indonesian and can switch in the middle of the call.
+
+- Reads a live frame from the nearest public traffic camera.
+- Checks BMKG weather warnings and current rain for that spot.
+- Files a structured report to a public live board.
+
+This is a hackathon prototype. It is not an emergency service. The code is on [GitHub](https://github.com/taufan759/waspada-voice).
+MD,
+                'details_id' => <<<'MD'
+Layanan telepon untuk melaporkan banjir, macet, dan jalan rusak di Indonesia, dibuat untuk Twilio Voice AI Hackathon. Penelepon bisa memakai bahasa Indonesia atau Inggris, dan boleh berganti di tengah panggilan.
+
+- Membaca gambar langsung dari CCTV lalu lintas publik terdekat.
+- Mengecek peringatan cuaca BMKG dan hujan saat itu di lokasi tersebut.
+- Menyusun laporan rapi ke papan laporan publik.
+
+Ini prototipe hackathon dan tidak menggantikan layanan darurat. Kodenya ada di [GitHub](https://github.com/taufan759/waspada-voice).
+MD,
+            ],
+            [
+                'slug' => 'herdlite', 'title' => 'HerdLite', 'categories' => ['fullstack'], 'kind' => 'Open Source Desktop App', 'year' => 2026,
+                'tags' => ['Rust', 'Desktop App', 'Open Source'], 'url' => 'https://github.com/taufan759/herdlite-app',
+                'en' => 'A local PHP server for Windows in a 2.5 MB program.',
+                'id' => 'Server PHP lokal untuk Windows dalam program berukuran 2,5 MB.',
+                'details_en' => <<<'MD'
+I wanted something lighter than XAMPP or Laravel Herd for daily work, so I wrote it in Rust. Every project folder opens at its own .test address, each site can use a different PHP version, and local HTTPS works without warnings.
+
+It uses about 1 MB of RAM when idle. The installer and the source are on GitHub, next to my other desktop tools: [CutKit](https://github.com/taufan759/cutkit-app) for video editing and [PDFKit](https://github.com/taufan759/pdfkit-app) for PDF files.
+MD,
+                'details_id' => <<<'MD'
+Saya butuh yang lebih ringan daripada XAMPP atau Laravel Herd untuk kerja harian, jadi saya menulisnya sendiri dengan Rust. Setiap folder proyek terbuka di alamat .test masing-masing, tiap situs bisa memakai versi PHP berbeda, dan HTTPS lokal jalan tanpa peringatan.
+
+Saat diam, program ini memakai sekitar 1 MB RAM. Installer dan kodenya ada di GitHub, bersama alat desktop saya yang lain: [CutKit](https://github.com/taufan759/cutkit-app) untuk edit video dan [PDFKit](https://github.com/taufan759/pdfkit-app) untuk file PDF.
 MD,
             ],
             [
@@ -444,27 +486,103 @@ Lain Dunia adalah rumah editorial bagi karya Harry Pantja, dirancang untuk diala
 MD,
             ],
             [
-                'slug' => 'dian-indah-abadi', 'title' => 'Dian Indah Abadi', 'categories' => ['fullstack', 'ai'], 'kind' => 'Corporate Website + SEO', 'year' => 2026,
-                'tags' => ['AI-assisted Development', 'Technical SEO', 'llms.txt', 'Responsive'], 'url' => 'https://www.dianindahabadi.com',
-                'en' => 'A corporate website made to be found, by people and by AI.',
-                'id' => 'Website korporat yang dibuat agar ditemukan, oleh manusia maupun AI.',
+                'slug' => 'adaptable-consulting', 'title' => 'Adaptable Consulting', 'categories' => ['fullstack'], 'kind' => 'Company Profile + Event Tickets', 'year' => 2024,
+                'tags' => ['Event Ticketing', 'Midtrans', 'MySQL', 'Laravel'], 'url' => 'https://adaptableconsulting.id/',
+                'en' => 'A company profile that quietly sells out events.',
+                'id' => 'Company profile yang diam-diam membuat tiket event ludes.',
                 'details_en' => <<<'MD'
-A company presence built with search in mind, including the new generation of AI search.
+A consultancy\'s story on the surface, a ticketing engine underneath. Visitors read, get interested and walk out with a ticket.
 
 #### A glimpse
 
-- **Technical SEO** done properly.
-- **Ready for AI answers**, with llms.txt.
-- **Fast and responsive.**
+- **A clean company profile.**
+- **Event ticketing** with Midtrans payments.
+- **Merchant setup** handled end to end.
 MD,
                 'details_id' => <<<'MD'
-Kehadiran perusahaan yang dibangun dengan mata pada pencarian, termasuk generasi baru pencarian AI.
+Di permukaan, kisah sebuah konsultan. Di bawahnya, mesin tiket. Pengunjung membaca, tertarik, lalu pulang membawa tiket.
 
 #### Sekilas
 
-- **SEO teknis** yang dikerjakan benar.
-- **Siap dijawab AI**, lengkap dengan llms.txt.
-- **Cepat dan responsif.**
+- **Company profile** yang rapi.
+- **Tiket event** dengan pembayaran Midtrans.
+- **Setup merchant** diurus dari awal sampai akhir.
+MD,
+            ],
+            [
+                'slug' => 'miemiebrownie', 'title' => 'MiemieBrownie', 'categories' => ['fullstack'], 'kind' => 'E-commerce', 'year' => 2024,
+                'tags' => ['E-commerce', 'Midtrans', 'MySQL', 'Laravel'], 'url' => 'https://miemiebrownie.com/',
+                'en' => 'You will want brownies by the time you reach checkout.',
+                'id' => 'Sampai di halaman checkout, kamu pasti sudah kepingin brownies.',
+                'details_en' => <<<'MD'
+An online bakery built so the products do the persuading. Brownies, hampers and a checkout that feels as smooth as the batter.
+
+#### A glimpse
+
+- **Catalogue and hampers** worth scrolling.
+- **Secure checkout** with Midtrans.
+- **Looks right** on every screen.
+MD,
+                'details_id' => <<<'MD'
+Toko roti online yang membiarkan produknya yang membujuk. Brownies, hampers, dan checkout semulus adonannya.
+
+#### Sekilas
+
+- **Katalog dan hampers** yang enak di-scroll.
+- **Checkout aman** dengan Midtrans.
+- **Tampil pas** di semua layar.
+MD,
+            ],
+            [
+                'slug' => 'raylife', 'title' => 'Raylife', 'categories' => ['fullstack', 'ai'], 'kind' => 'Discovery Platform', 'year' => 2026,
+                'tags' => ['Frontend', 'AI Tools', 'Platform Integration', 'Responsive'], 'url' => 'https://raylife.id/',
+                'en' => 'One doorway to a whole world of wellness tools.',
+                'id' => 'Satu pintu menuju dunia alat wellness.',
+                'details_en' => <<<'MD'
+Raylife gathers wellness experiences, some of them AI-powered, behind a single, welcoming entrance.
+
+#### A glimpse
+
+- **Discovery** that feels effortless.
+- **AI tools** a tap away.
+- **Responsive** from the smallest phone up.
+MD,
+                'details_id' => <<<'MD'
+Raylife menghimpun pengalaman wellness, sebagian berbasis AI, di balik satu pintu masuk yang ramah.
+
+#### Sekilas
+
+- **Penemuan** yang terasa mudah.
+- **Alat AI** hanya satu ketukan.
+- **Responsif** dari ponsel terkecil.
+MD,
+            ],
+            [
+                'slug' => 'baleide', 'title' => 'Baleide', 'categories' => ['fullstack', 'ai'], 'kind' => 'E-commerce + AI', 'year' => 2026,
+                'tags' => ['AI Chatbot', 'Midtrans', 'MySQL', 'Laravel'],
+                'en' => 'A bookstore that talks back. Browse, ask, and let the right book find you.',
+                'id' => 'Toko buku yang bisa diajak ngobrol. Jelajahi, bertanya, dan biarkan buku yang tepat menemukanmu.',
+                'details_en' => <<<'MD'
+Baleide is where reading meets conversation. Digital books, a smooth purchase and an assistant that understands what you are in the mood for.
+
+#### A glimpse
+
+- **Ebooks** ready to read the moment they are yours.
+- **A chatbot** that recommends instead of just searching.
+- **Secure checkout** through Midtrans.
+
+Laravel, MySQL and a little AI magic.
+MD,
+                'details_id' => <<<'MD'
+Baleide adalah tempat membaca bertemu percakapan. Buku digital, pembelian yang mulus, dan asisten yang paham kamu sedang ingin membaca apa.
+
+#### Sekilas
+
+- **Ebook** yang siap dibaca begitu menjadi milikmu.
+- **Chatbot** yang merekomendasikan, bukan sekadar mencari.
+- **Checkout aman** lewat Midtrans.
+
+Laravel, MySQL, dan sedikit sihir AI.
 MD,
             ],
             [
