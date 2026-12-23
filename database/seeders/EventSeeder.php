@@ -19,8 +19,8 @@ class EventSeeder extends Seeder
                 'title_id' => 'DEEPX Unpad Hackathon 2026',
                 'organizer' => 'Universitas Padjadjaran', 'location' => 'Bandung', 'year' => 2026, 'sort' => 0,
                 'role' => 'Member of team Skinovate', 'role_id' => 'Anggota tim Skinovate',
-                'description' => 'Bootcamp and pitching on 17-20 December 2026. Our team presented LABCOS.AI, an AI skin analysis idea.',
-                'description_id' => 'Bootcamp dan pitching pada 17-20 Desember 2026. Tim kami mempresentasikan LABCOS.AI, gagasan analisis kulit berbasis AI.',
+                'description' => 'Bootcamp and pitching on 17-20 December 2026. Our team passed with LABCOS.AI, an AI skin analysis idea, and received Rp5 million to build the prototype.',
+                'description_id' => 'Bootcamp dan pitching pada 17-20 Desember 2026. Tim kami lolos dengan LABCOS.AI, gagasan analisis kulit berbasis AI, dan mendapat pendanaan Rp5 juta untuk membuat prototipenya.',
             ],
             [
                 'title' => 'Cosmobeauty with Lunaray Beauty Factory',
