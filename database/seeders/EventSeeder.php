@@ -50,9 +50,9 @@ class EventSeeder extends Seeder
                 'title' => 'Pertamina workshop with Danantara',
                 'title_id' => 'Workshop Pertamina bersama Danantara',
                 'organizer' => 'Pertamina & Danantara', 'location' => 'CX 100', 'year' => 2026, 'sort' => 3,
-                'role' => 'Participant', 'role_id' => 'Peserta',
-                'description' => 'Attended the Pertamina workshop together with Danantara at CX 100.',
-                'description_id' => 'Mengikuti workshop Pertamina bersama Danantara di CX 100.',
+                'role' => 'Organizing team', 'role_id' => 'Tim penyelenggara',
+                'description' => 'Helped on the organizing side of the Pertamina workshop with Danantara at CX 100.',
+                'description_id' => 'Membantu dari sisi penyelenggara pada workshop Pertamina bersama Danantara di CX 100.',
             ],
         ];
 
