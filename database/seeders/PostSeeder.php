@@ -346,7 +346,7 @@ At Lunaray Beauty Factory in Bandung I work on software, and increasingly on AI 
 
 #### A conversation beats a long form
 
-A wellness analysis normally starts with a long questionnaire. People abandon those. The analyzer instead asks a few questions and decides what to ask next based on the previous answers, wired together with n8n workflows. The visitor feels they are talking, not filling in boxes, and the result still has enough information behind it. The lesson: make the interface as short as the situation allows, and let the logic do the branching.
+A wellness analysis normally starts with a long questionnaire. People abandon those. The analyzer instead asks a few questions and decides what to ask next based on the previous answers. The visitor feels they are talking, not filling in boxes, and the result still has enough information behind it. The lesson: make the interface as short as the situation allows, and let the logic do the branching.
 
 #### The domain sets the rules, not the model
 
@@ -364,7 +364,7 @@ Seeing visitors use the analyzer at a trade show taught me more than a week of t
 
 1. Start from the user's shortest path to a useful answer.
 2. Let the domain expert define what the tool must never say.
-3. Use automation (n8n) for the plumbing and keep the prompts small and testable.
+3. Use automation for the plumbing and keep the prompts small and testable.
 4. Put it in front of real users as soon as it is safe to do so.
 MD,
                 'body_id' => <<<'MD'
@@ -372,7 +372,7 @@ Di Lunaray Beauty Factory, Bandung, saya mengerjakan perangkat lunak, dan semaki
 
 #### Percakapan mengalahkan formulir panjang
 
-Analisis wellness biasanya diawali kuesioner panjang. Orang meninggalkannya. Analyzer ini justru mengajukan beberapa pertanyaan lalu menentukan pertanyaan berikutnya dari jawaban sebelumnya, dirangkai dengan workflow n8n. Pengunjung merasa sedang berbicara, bukan mengisi kotak, dan hasilnya tetap punya cukup informasi. Pelajarannya: buat antarmuka sependek yang diizinkan situasinya, dan biarkan logika yang bercabang.
+Analisis wellness biasanya diawali kuesioner panjang. Orang meninggalkannya. Analyzer ini justru mengajukan beberapa pertanyaan lalu menentukan pertanyaan berikutnya dari jawaban sebelumnya. Pengunjung merasa sedang berbicara, bukan mengisi kotak, dan hasilnya tetap punya cukup informasi. Pelajarannya: buat antarmuka sependek yang diizinkan situasinya, dan biarkan logika yang bercabang.
 
 #### Bidangnya yang menentukan aturan, bukan modelnya
 
@@ -390,7 +390,7 @@ Melihat pengunjung memakai analyzer di pameran mengajarkan saya lebih banyak dar
 
 1. Mulai dari jalur terpendek pengguna menuju jawaban yang berguna.
 2. Biarkan ahli bidang menentukan apa yang tidak boleh pernah dikatakan alat itu.
-3. Pakai otomasi (n8n) untuk pipanya dan jaga prompt tetap kecil dan bisa diuji.
+3. Pakai otomasi untuk pipanya dan jaga prompt tetap kecil dan bisa diuji.
 4. Hadapkan ke pengguna nyata secepat aman dilakukan.
 MD,
             ],
