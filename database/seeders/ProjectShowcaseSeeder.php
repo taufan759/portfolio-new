@@ -70,6 +70,10 @@ People now ask an AI assistant which cosmetics manufacturer to use, and the assi
 - Images converted to WebP, which cut their total weight by about 91%.
 - AILUNA, the assistant that answers visitors' questions about Lunaray, and the admin portal behind the site.
 
+#### The result so far
+
+On 23 December 2026 I asked ChatGPT for the best contract cosmetics manufacturers in Bandung. Lunaray came first, with lunaray.id among the cited sources. That is one answer on one day, and it can change.
+
 #### Check it yourself
 
 Open [robots.txt](https://lunaray.id/robots.txt) and [llms.txt](https://lunaray.id/llms.txt), or run `npx github:taufan759/ai-crawler-check lunaray.id`.
@@ -87,6 +91,10 @@ Orang sekarang bertanya ke asisten AI soal pabrik kosmetik mana yang cocok, dan 
 - Sitemap, ping IndexNow, dan halaman untuk pencarian lokal di Bandung.
 - Gambar diubah ke WebP, sehingga total ukurannya turun sekitar 91%.
 - AILUNA, asisten yang menjawab pertanyaan pengunjung tentang Lunaray, beserta portal admin di balik situsnya.
+
+#### Hasil sejauh ini
+
+Pada 23 Desember 2026 saya bertanya ke ChatGPT soal pabrik maklon kosmetik terbaik di Bandung. Lunaray muncul di urutan pertama, dengan lunaray.id sebagai salah satu sumbernya. Ini satu jawaban pada satu hari, jadi hasilnya bisa berubah.
 
 #### Cek sendiri
 
@@ -160,6 +168,44 @@ Hasilnya berupa informasi umum tentang kulit dan tidak menggantikan pemeriksaan 
 MD,
             ],
             [
+                'slug' => 'lisa', 'title' => 'Lisa', 'categories' => ['ai', 'fullstack'], 'kind' => 'WhatsApp AI Assistant', 'year' => 2026,
+                'tags' => ['AI Agent', 'WhatsApp', 'Automation', 'Python', 'Docker'], 'url' => 'https://whatsapp.com/channel/0029Vb9lusdHbFV5QyTZYs12',
+                'en' => 'An AI assistant on WhatsApp that keeps my work journal and shares screened job openings every day.',
+                'id' => 'Asisten AI di WhatsApp yang mencatat jurnal kerja saya dan membagikan lowongan tersaring setiap hari.',
+                'details_en' => <<<'MD'
+Lisa runs on Hermes Agent, an open source agent framework, in Docker on my own machine. I use it for my work journal, reminders and email summaries. Friends use it in a few WhatsApp groups.
+
+#### A public channel for job seekers
+
+Through Lisa I run [Info Harian & Loker](https://whatsapp.com/channel/0029Vb9lusdHbFV5QyTZYs12), a WhatsApp channel with job openings in Indonesia from many fields and cities. It also posts the day's weather.
+
+Every opening is screened before it goes out: a clear company, an official page that is still open, and no fees. The screening is automatic, so a mistake can still slip through.
+
+#### What I built
+
+- More than 30 scheduled jobs, fed by Python scripts that collect openings, weather and prices.
+- A list of openings already sent, so the channel does not repeat them.
+- A skill that reads public traffic cameras.
+- Fixes to the WhatsApp connection.
+MD,
+                'details_id' => <<<'MD'
+Lisa berjalan di atas Hermes Agent, framework agen open source, di dalam Docker di komputer saya sendiri. Saya memakainya untuk jurnal kerja, pengingat, dan ringkasan email. Teman-teman memakainya di beberapa grup WhatsApp.
+
+#### Saluran publik untuk pencari kerja
+
+Lewat Lisa saya mengelola [Info Harian & Loker](https://whatsapp.com/channel/0029Vb9lusdHbFV5QyTZYs12), saluran WhatsApp berisi lowongan di Indonesia dari berbagai bidang dan kota. Info cuaca harian juga dikirim ke sana.
+
+Setiap lowongan disaring sebelum dikirim: perusahaannya jelas, halamannya resmi dan masih dibuka, dan tidak memungut biaya. Penyaringannya otomatis, jadi sesekali masih bisa ada yang keliru.
+
+#### Yang saya kerjakan
+
+- Lebih dari 30 tugas terjadwal, dengan skrip Python yang mengumpulkan lowongan, cuaca, dan harga.
+- Catatan lowongan yang sudah dikirim, supaya tidak berulang.
+- Kemampuan membaca CCTV lalu lintas publik.
+- Perbaikan pada sambungan WhatsApp-nya.
+MD,
+            ],
+            [
                 'slug' => 'dbrandainalize', 'title' => 'dbrandAInalize', 'categories' => ['ai', 'fullstack'], 'kind' => 'AI Analytics Platform', 'year' => 2026,
                 'tags' => ['AI Integration', 'Data Analytics', 'Chatbot', 'Laravel'], 'url' => 'https://sentiment.raycorp.id/',
                 'en' => 'What if a brand could read the internet\'s mood in real time, and then ask it questions?',
@@ -188,6 +234,55 @@ Dibangun dengan Laravel dan integrasi AI. Sisanya lebih menarik dilihat langsung
 MD,
             ],
             [
+                'slug' => 'cutkit', 'title' => 'CutKit', 'categories' => ['fullstack', 'ai'], 'kind' => 'Open Source Video Editor', 'year' => 2026,
+                'tags' => ['Rust', 'Tauri', 'ffmpeg', 'Open Source'], 'url' => 'https://github.com/taufan759/cutkit-app',
+                'en' => 'A light video editor that turns speech into captions on your own computer.',
+                'id' => 'Editor video ringan yang mengubah suara jadi caption langsung di komputermu.',
+                'details_en' => <<<'MD'
+CutKit is a desktop editor in the spirit of CapCut, for vertical Shorts and longer 16:9 videos. I wrote it in Rust with Tauri, and it runs on Windows, macOS and Linux.
+
+- Timeline editing with transitions, effects, keyframes, music and titles.
+- Word-by-word captions made from the voice track by a local speech model.
+- Text-to-speech and background removal.
+- MP4 export with ffmpeg. The internet is only needed to download the models you choose.
+
+The installers and the source are on [GitHub](https://github.com/taufan759/cutkit-app/releases/latest).
+
+#### Two smaller tools
+
+[PDFKit](https://github.com/taufan759/pdfkit-app) merges, splits, compresses and locks PDF files without uploading them anywhere. [VoiceKit](https://github.com/taufan759/voicekit-app) turns scripts into speech through the ElevenLabs API. For now both have to be built from source.
+MD,
+                'details_id' => <<<'MD'
+CutKit adalah editor desktop sejenis CapCut, untuk Shorts vertikal maupun video 16:9 yang lebih panjang. Saya menulisnya dengan Rust dan Tauri, dan aplikasinya berjalan di Windows, macOS, dan Linux.
+
+- Edit di timeline dengan transisi, efek, keyframe, musik, dan judul.
+- Caption kata per kata dari suara, dibuat oleh model suara di komputer sendiri.
+- Teks menjadi suara dan hapus latar belakang.
+- Ekspor MP4 dengan ffmpeg. Internet hanya dipakai untuk mengunduh model yang dipilih.
+
+Installer dan kodenya ada di [GitHub](https://github.com/taufan759/cutkit-app/releases/latest).
+
+#### Dua alat yang lebih kecil
+
+[PDFKit](https://github.com/taufan759/pdfkit-app) menggabung, memisah, mengompres, dan mengunci PDF tanpa mengunggahnya ke mana pun. [VoiceKit](https://github.com/taufan759/voicekit-app) mengubah naskah menjadi suara lewat API ElevenLabs. Untuk sekarang keduanya masih harus dibangun dari kode.
+MD,
+            ],
+            [
+                'slug' => 'herdlite', 'title' => 'HerdLite', 'categories' => ['fullstack'], 'kind' => 'Open Source Desktop App', 'year' => 2026,
+                'tags' => ['Rust', 'Desktop App', 'Open Source'], 'url' => 'https://github.com/taufan759/herdlite-app',
+                'en' => 'A local PHP server for Windows in a 2.5 MB program.',
+                'id' => 'Server PHP lokal untuk Windows dalam program berukuran 2,5 MB.',
+                'details_en' => <<<'MD'
+I wanted something lighter than XAMPP or Laravel Herd for daily work, so I wrote it in Rust. Every project folder opens at its own .test address, each site can use a different PHP version, and local HTTPS works without warnings.
+
+It uses about 1 MB of RAM when idle. The installer and the source are on GitHub, next to my other desktop tools: [CutKit](https://github.com/taufan759/cutkit-app) for video editing and [PDFKit](https://github.com/taufan759/pdfkit-app) for PDF files.
+MD,
+                'details_id' => <<<'MD'
+Saya butuh yang lebih ringan daripada XAMPP atau Laravel Herd untuk kerja harian, jadi saya menulisnya sendiri dengan Rust. Setiap folder proyek terbuka di alamat .test masing-masing, tiap situs bisa memakai versi PHP berbeda, dan HTTPS lokal jalan tanpa peringatan.
+
+Saat diam, program ini memakai sekitar 1 MB RAM. Installer dan kodenya ada di GitHub, bersama alat desktop saya yang lain: [CutKit](https://github.com/taufan759/cutkit-app) untuk edit video dan [PDFKit](https://github.com/taufan759/pdfkit-app) untuk file PDF.
+MD,
+            ],            [
                 'slug' => 'raystore', 'title' => 'RayStore', 'categories' => ['fullstack', 'ai'], 'kind' => 'Multi-Role E-commerce', 'year' => 2026,
                 'tags' => ['Multi-Role', 'AI Shopping Assistant', 'Midtrans', 'Laravel'], 'url' => 'https://store.raylife.id/store',
                 'en' => 'Not just a shop. Customers, affiliates, distributors and dropshippers each walk in through a different door.',
@@ -421,22 +516,7 @@ Layanan telepon untuk melaporkan banjir, macet, dan jalan rusak di Indonesia, di
 Ini prototipe hackathon dan tidak menggantikan layanan darurat. Kodenya ada di [GitHub](https://github.com/taufan759/waspada-voice).
 MD,
             ],
-            [
-                'slug' => 'herdlite', 'title' => 'HerdLite', 'categories' => ['fullstack'], 'kind' => 'Open Source Desktop App', 'year' => 2026,
-                'tags' => ['Rust', 'Desktop App', 'Open Source'], 'url' => 'https://github.com/taufan759/herdlite-app',
-                'en' => 'A local PHP server for Windows in a 2.5 MB program.',
-                'id' => 'Server PHP lokal untuk Windows dalam program berukuran 2,5 MB.',
-                'details_en' => <<<'MD'
-I wanted something lighter than XAMPP or Laravel Herd for daily work, so I wrote it in Rust. Every project folder opens at its own .test address, each site can use a different PHP version, and local HTTPS works without warnings.
 
-It uses about 1 MB of RAM when idle. The installer and the source are on GitHub, next to my other desktop tools: [CutKit](https://github.com/taufan759/cutkit-app) for video editing and [PDFKit](https://github.com/taufan759/pdfkit-app) for PDF files.
-MD,
-                'details_id' => <<<'MD'
-Saya butuh yang lebih ringan daripada XAMPP atau Laravel Herd untuk kerja harian, jadi saya menulisnya sendiri dengan Rust. Setiap folder proyek terbuka di alamat .test masing-masing, tiap situs bisa memakai versi PHP berbeda, dan HTTPS lokal jalan tanpa peringatan.
-
-Saat diam, program ini memakai sekitar 1 MB RAM. Installer dan kodenya ada di GitHub, bersama alat desktop saya yang lain: [CutKit](https://github.com/taufan759/cutkit-app) untuk edit video dan [PDFKit](https://github.com/taufan759/pdfkit-app) untuk file PDF.
-MD,
-            ],
             [
                 'slug' => 'custom-photo-booth', 'title' => 'Custom Photo Booth', 'categories' => ['fullstack'], 'kind' => 'Web App', 'year' => 2026,
                 'tags' => ['Full-stack', 'Camera API', 'Image Processing', 'Admin Dashboard'], 'url' => 'https://photobooth.rayandra.com/',
@@ -639,10 +719,10 @@ MD,
                 'en' => 'Public services, brought a little closer to the people they serve.',
                 'id' => 'Layanan publik, dibuat sedikit lebih dekat dengan warga yang dilayani.',
                 'details_en' => <<<'MD'
-A website for a one-stop public service in South Sulawesi, built to make something official feel approachable.
+The integrated public service website of the Ministry of Religious Affairs in South Sulawesi. I built it as a freelance project with two friends from university.
 MD,
                 'details_id' => <<<'MD'
-Website untuk layanan terpadu satu pintu di Sulawesi Selatan, dibuat agar urusan resmi terasa lebih ramah.
+Website pelayanan terpadu satu pintu Kementerian Agama di Sulawesi Selatan. Saya mengerjakannya sebagai proyek lepas bersama dua teman kuliah.
 MD,
             ],
             [
@@ -651,10 +731,14 @@ MD,
                 'en' => 'Budget and performance numbers for an entire regency, finally in one clear view.',
                 'id' => 'Angka anggaran dan kinerja satu kabupaten, akhirnya dalam satu tampilan yang jelas.',
                 'details_en' => <<<'MD'
-A monitoring system for budget realisation and performance of regional government offices (Pemkab Timor Tengah Utara).
+A system for the government of North Central Timor Regency, East Nusa Tenggara, to follow how far each office has come: physical progress on one side, money spent on the other.
+
+I worked on it as a freelance project with friends from university, from late 2025 to early 2026. The system is internal, so there is no public link.
 MD,
                 'details_id' => <<<'MD'
-Sistem monitoring realisasi anggaran dan kinerja OPD di lingkungan Pemkab Timor Tengah Utara.
+Sistem untuk Pemerintah Kabupaten Timor Tengah Utara, NTT, guna memantau kemajuan tiap perangkat daerah: realisasi fisik di satu sisi, realisasi keuangan di sisi lain.
+
+Saya mengerjakannya sebagai proyek lepas bersama teman kuliah, dari akhir 2025 sampai awal 2026. Sistemnya untuk internal, jadi tidak ada tautan publik.
 MD,
             ],
         ];
