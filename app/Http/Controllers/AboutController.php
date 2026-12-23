@@ -17,9 +17,9 @@ class AboutController extends Controller
 
         // Related project slugs for each "area of focus" (same order as lang about.focus_items).
         $focusSlugs = [
-            ['raystore', 'ray-academy', 'adaptable-consulting', 'miemiebrownie', 'herdlite', 'custom-photo-booth'],
-            ['skin-analyzer', 'dbrandainalize', 'cantik-ai-wellness-analyzer', 'ai-product-concept-simulator'],
-            ['kang-wendra'],
+            ['raystore', 'ray-academy', 'adaptable-consulting', 'miemiebrownie', 'cutkit', 'herdlite'],
+            ['skin-analyzer', 'lisa', 'dbrandainalize', 'cantik-ai-wellness-analyzer', 'ai-product-concept-simulator'],
+            ['kang-wendra', 'lisa'],
             ['lunaray-beauty-factory', 'ai-crawler-check', 'apt-cahya', 'dian-indah-abadi'],
             ['senada'],
         ];
