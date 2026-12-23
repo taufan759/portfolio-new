@@ -146,7 +146,7 @@ class SeoController extends Controller
 
             $out[] = "# {$site['name']}";
             $out[] = '';
-            $out[] = "> Portfolio of {$site['name']}, a software engineer, AI enthusiast and content creator based in {$site['city']}, {$site['region']}, Indonesia, working at {$site['employer']}. Software across web and apps with Laravel and React; AI products such as a social-listening platform, an adaptive AI wellness analyzer, a product concept simulator and chatbots; n8n automation and sitemap content pipelines; Midtrans payments; and technical SEO / LLM discoverability. He also runs two Indonesian short-video channels on history and science, and writes personal essays. The site is available in Indonesian (/id) and English (/en).";
+            $out[] = "> Portfolio of {$site['name']}, a software engineer, AI enthusiast and content creator based in {$site['city']}, {$site['region']}, Indonesia, working at {$site['employer']}. AI search work that makes sites readable to crawlers such as GPTBot, ClaudeBot and PerplexityBot (lunaray.id, aptcahya.com), and ai-crawler-check, an open source tool that tests it; AI products such as a social-listening platform, a skin analyzer (team project) and chatbots; full-stack web and desktop software with React, Node.js, Laravel and Rust; and Midtrans payments. He also runs two Indonesian short-video channels on history and science, and writes personal essays. The site is available in Indonesian (/id) and English (/en).";
             $out[] = '';
 
             $out[] = '## Key facts';

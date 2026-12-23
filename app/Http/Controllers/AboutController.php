@@ -17,10 +17,10 @@ class AboutController extends Controller
 
         // Related project slugs for each "area of focus" (same order as lang about.focus_items).
         $focusSlugs = [
-            ['baleide', 'ray-academy', 'adaptable-consulting', 'miemiebrownie', 'raylife', 'custom-photo-booth'],
-            ['dbrandainalize', 'cantik-ai-wellness-analyzer', 'ai-product-concept-simulator', 'baleide'],
-            ['kang-wendra', 'cantik-ai-wellness-analyzer'],
-            ['dian-indah-abadi'],
+            ['raystore', 'ray-academy', 'adaptable-consulting', 'miemiebrownie', 'herdlite', 'custom-photo-booth'],
+            ['skin-analyzer', 'dbrandainalize', 'cantik-ai-wellness-analyzer', 'ai-product-concept-simulator'],
+            ['kang-wendra'],
+            ['lunaray-beauty-factory', 'ai-crawler-check', 'apt-cahya', 'dian-indah-abadi'],
             ['senada'],
         ];
         $bySlug = Project::where('is_published', true)->whereIn('slug', collect($focusSlugs)->flatten()->unique())->get()->keyBy('slug');
